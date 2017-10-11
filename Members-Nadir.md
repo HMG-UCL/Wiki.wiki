@@ -6,15 +6,17 @@
 ## Current post
 
 ## Education & career
-* Undergraduate Degree
+* Undergraduate Degree: 
+UCL - MSci Natural Sciences (2014)
 * PhD
-* Post-docs
+CDT ACM Imperial/UCL 
 
 ## Research summary
+Neutron Diffraction and Monte Carlo simulations of solvents and carbon nanotube solutions.
 
 ## Contact details & links
 * Webpage: 
-* Email: 
+* Email: nadir.basma.10@ucl.ac.uk
 
 ## Publications
 
