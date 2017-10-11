@@ -5,11 +5,11 @@
 
 ## Current post
 
+CDT ACM Imperial/UCL. Supervisors: Chris Howard and Milo Shaffer.
+
 ## Education & career
-* Undergraduate Degree: 
-UCL - MSci Natural Sciences (2014)
-* PhD
-CDT ACM Imperial/UCL 
+* UCL - MSci Natural Sciences (2014)
+* CDT ACM Imperial/UCL 
 
 ## Research summary
 Neutron Diffraction and Monte Carlo simulations of solvents and carbon nanotube solutions.
