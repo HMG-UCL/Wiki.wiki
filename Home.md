@@ -1,6 +1,6 @@
 Welcome to the wiki! Use the links below to navigate.
 
-* Lab procedures
-* Group members
-* Literature & theory
-* Admin
+* [Lab procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
+* [Group members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
+* [Literature & theory](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
+* [Admin](https://github.com/HMG-UCL/Wiki/wiki/Admin)
