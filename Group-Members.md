@@ -14,7 +14,7 @@ PhD students:
 * [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir)
 * [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy)
 * [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah)
-* [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch)
+* [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) (Neal Skipper)
 * [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
 
 * [Associated PhD students](https://github.com/HMG-UCL/Wiki/wiki/Associated-PhD-Students)
