@@ -1,6 +1,5 @@
 # Szymon Bartus
-
-![Szymon Bartus](https://raw.githubusercontent.com/HMG-UCL/Wiki/master/Szymon.JPG?token=AeagfOAg6zhYdZzIVoqeD1-BVCRD2wgwks5Z51ewwA%3D%3D)
+<img src="https://raw.githubusercontent.com/HMG-UCL/Wiki/master/Szymon.JPG?token=AeagfOAg6zhYdZzIVoqeD1-BVCRD2wgwks5Z51ewwA%3D%3D" width="200">
 
 ## Current post
 
