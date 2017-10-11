@@ -1,6 +1,6 @@
 # Professor Neal Skipper 
 
-<img src="http://www.ucl.ac.uk/~ucapnsz/images/nts-april2010.jpg" width="100">
+<img src="http://www.ucl.ac.uk/~ucapnsz/images/nts-april2010.jpg" width="200">
 
 ## Current post
 
