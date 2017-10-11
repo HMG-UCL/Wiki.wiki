@@ -1,3 +1,5 @@
+![Howard Materials Group](https://raw.githubusercontent.com/HMG-UCL/Wiki/master/logo.png?token=AeagfPF7oKH7YYukbioD-qbmdtc8cAB9ks5Z53a1wA%3D%3D)
+
 # [Home](https://github.com/HMG-UCL/Wiki/wiki)
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ## [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
