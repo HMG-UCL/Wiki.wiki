@@ -5,9 +5,9 @@ PI's:
 * [Neal Skipper](https://github.com/HMG-UCL/Wiki/wiki/Members-Neal-Skipper)
 
 Associated post-docs:
+* [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley)
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen)
 * [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller)
-* [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley)
 
 PhD students:
 * [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) 
