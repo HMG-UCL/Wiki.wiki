@@ -16,3 +16,6 @@ PhD students:
 * [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah)
 * [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch)
 * [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
+
+* [Associated PhD students](https://github.com/HMG-UCL/Wiki/wiki/Associated-PhD-Students)
+* [Past PhD students](https://github.com/HMG-UCL/Wiki/wiki/Past-PhD-Students)
