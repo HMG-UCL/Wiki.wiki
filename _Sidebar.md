@@ -18,7 +18,7 @@
 ### [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir)
 ### [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy)
 ### [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah)
-### [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch
+### [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch)
 ### [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
 ### [Associated PhD Students](https://github.com/HMG-UCL/Wiki/wiki/Associated-PhD-Students)
 ### [Past PhD Students](https://github.com/HMG-UCL/Wiki/wiki/Past-PhD-Students)
