@@ -1,4 +1,4 @@
-# Nadir Basmir
+# Nadir Basma
 
 <img src="https://raw.githubusercontent.com/HMG-UCL/Wiki/master/20171011_134901.jpg?token=AeagfIsK7JcdKYB2258bVwUeYlHJTGDZks5Z509WwA%3D%3D" width="200" class="rotateimg90">
 
