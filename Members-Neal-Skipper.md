@@ -1,5 +1,5 @@
-# Professor Neal Skipper
-
+# Professor Neal Skipper 
+![Neal Skipper](http://www.ucl.ac.uk/~ucapnsz/images/nts-april2010.jpg)
 ## Current post
 
 Neal Skipper is Professor of Physics and a founder member of the Condensed Matter and Materials Physics group (CMMP) at University College London. He is also a Principal Investigator in the London Centre for Nanotechnology	(LCN).
