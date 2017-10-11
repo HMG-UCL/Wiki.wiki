@@ -21,8 +21,8 @@ My original project was to produce a glass from a metal-ammonia solution however
 ## Publications
 
 * [Transfer report](https://github.com/HMG-UCL/Wiki/blob/master/transfersmall.pdf)
-* [Literature review of black phosphorus](Wiki/BPlitreviewsmall.pdf)
-* [Literature review of Metal-ammonia solutions](Wiki/met-amm-solns.pdf)
+* [Literature review of black phosphorus](https://github.com/HMG-UCL/Wiki/blob/master/BPlitreviewsmall.pdf)
+* [Literature review of Metal-ammonia solutions](https://github.com/HMG-UCL/Wiki/blob/master/met-amm-solns.pdf)
 
 ## Personal profile
 
