@@ -10,12 +10,14 @@ Associated post-docs:
 * [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller)
 
 PhD students:
-* [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) 
-* [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir)
-* [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy)
-* [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah)
-* [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) (Neal Skipper)
-* [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
+* [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) (C.H)
+* [Anna](https://github.com/HMG-UCL/Wiki/wiki/Anna) (N.S.)
+* [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) (C.H)
+* [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy) (C.H)
+* [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) (C.H)
+* [David Ingram](https://github.com/HMG-UCL/Wiki/wiki/David-Ingram) (N.S.)
+* [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) (N.S.)
+* [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) (C.H)
 
 * [Associated PhD students](https://github.com/HMG-UCL/Wiki/wiki/Associated-PhD-Students)
 * [Past PhD students](https://github.com/HMG-UCL/Wiki/wiki/Past-PhD-Students)
