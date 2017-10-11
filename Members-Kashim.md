@@ -2,17 +2,26 @@
 
 ## Current post
 
+Top Don
+
 ## Education & career
-* Undergraduate Degree
-* PhD
-* Post-docs
+* Better than yours
+* 2013 UCL Physics MSci 
 
 ## Research summary
 
+Sleep and more sleep.
+Transition metal dichalcogenides, CNTs and topological insulators. Raman and superconductivity.
+
 ## Contact details & links
-* Webpage: 
-* Email: 
+* Webpage: www.top.don
+* Email: mohammed.subhan.09@ucl.ac.uk
 
 ## Publications
 
+Those are for plebs
+
 ## Personal profile
+
+I'm the guy that taught you all you know.
+
