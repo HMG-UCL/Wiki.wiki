@@ -5,7 +5,7 @@
 
 ## Current post
 
-CDT ACM Imperial/UCL. Supervisors: Chris Howard and Milo Shaffer.
+CDT ACM Imperial/UCL. Supervisors: [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard) and Milo Shaffer.
 
 ## Education & career
 * UCL - MSci Natural Sciences (2014)
