@@ -3,7 +3,7 @@ Lists below contain links relevant to specific materials.
 ## Black phosphorus
 * [Review paper 1]() - Properties Link not working
 * [Review paper 2]() - Applications Link not working
-* [Review paper 3]() - Uniqueness Link not working
+* [Review paper 3](http://ieeexplore.ieee.org/document/7585789/) - Green's formalism tight binding model
 * [Review paper 4](https://github.com/HMG-UCL/Wiki/blob/master/BPlitreviewsmall.pdf) - By Mitch
 
 ## Carbon Nanotubes
