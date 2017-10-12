@@ -14,7 +14,7 @@ The following risk assessments are essential to all work in the labs, see Neal's
 * CMMP general risk assessment
 * Any risk assessments relating to gases, or specific chemicals etc
 
-Risk assessments are handled on UCL risknet tools. You will need to get this setup if you are just starting out at UCL. Once setup you can see all previous risk assessments in the group and copy any to your pages that you will need for specific work.
+Risk assessments are handled on UCL [risknet](https://ucl-safety.co.uk/Home/home.aspx) tools. You will need to get this setup if you are just starting out at UCL. Once setup you can see all previous risk assessments in the group and copy any to your pages that you will need for specific work.
 
 ## Equipment Training
 See [equipment training](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use) page for more details.
