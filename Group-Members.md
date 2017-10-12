@@ -1,8 +1,9 @@
 Click the links below to explore profiles for each group member.
 
 PI's:
-* [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 * [Neal Skipper](https://github.com/HMG-UCL/Wiki/wiki/Members-Neal-Skipper)
+* [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
+
 
 Associated post-docs:
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley)
