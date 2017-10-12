@@ -6,6 +6,7 @@ The following pieces of safety training should be completed:
 * Gas regulators
 * Making risk assessments
 * Health and safety
+* Fire safety at UCL
 
 ## Risk Assessments
 The following risk assessments are essential to all work in the labs, see Neal's website for more info:
