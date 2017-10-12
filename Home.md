@@ -7,3 +7,6 @@ Welcome to the wiki! Use the links below to navigate.
 * [Lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
 
 For a guide on how to use the wiki, click [here]().
+
+<img src="https://raw.githubusercontent.com/HMG-UCL/Wiki/master/logo.png?token=AeagfD5nw8-42jTTfbSC7Bm-Xco-h1Saks5Z6I6xwA%3D%3D" width="200">
+
