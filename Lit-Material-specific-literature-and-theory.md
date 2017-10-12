@@ -1,1 +1,26 @@
-Info here
+Lists below contain links relevant to specific materials.
+
+## Black phosphorus
+* [Review paper 1]() - Properties Link not working
+* [Review paper 2]() - Applications Link not working
+* [Review paper 3]() - Uniqueness Link not working
+* [Review paper 4](https://github.com/HMG-UCL/Wiki/blob/master/BPlitreviewsmall.pdf) - By Mitch
+
+## Carbon Nanotubes
+
+## Graphene
+
+## Violet phosphorus
+
+## MoS2
+
+## MoSe2
+
+## BiTe
+
+## FeSe
+
+## Metal-ammonia solutions
+* [Review 1](https://github.com/HMG-UCL/Wiki/blob/master/met-amm-solns.pdf) - By Mitch
+* See Thompson book
+* [Mott](Metal-ammonia solutions) review
