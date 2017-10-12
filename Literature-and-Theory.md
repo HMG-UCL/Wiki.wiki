@@ -4,7 +4,7 @@ Please do not link all theory in your field as this will quickly be bogged down 
 
 Broad areas:
 
-* [Material specific literature and theory](https://github.com/HMG-UCL/Wiki/wiki/Lit-Material-specific-literature-and-theory)
+* [Material specific literature and theory](https://github.com/HMG-UCL/Wiki/wiki/Material-specific-literature-and-theory)
 * [Electronic theory of low-dimensional systems](https://github.com/HMG-UCL/Wiki/wiki/Lit-Electronic-theory-of-low-dimensional-systems)
 * [Characterisation techniques](https://github.com/HMG-UCL/Wiki/wiki/Lit-Characterisation-techniques)
 * [Simulations](https://github.com/HMG-UCL/Wiki/wiki/Lit-Simulations)
