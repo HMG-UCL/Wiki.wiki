@@ -8,5 +8,5 @@ Broad areas:
 * [Electronic theory of low-dimensional systems](https://github.com/HMG-UCL/Wiki/wiki/Lit-Electronic-theory-of-low-dimensional-systems)
 * [Characterisation techniques](https://github.com/HMG-UCL/Wiki/wiki/Lit-Characterisation-techniques)
 * [Simulations](https://github.com/HMG-UCL/Wiki/wiki/Lit-Simulations)
-* [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
+* [Solvation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
