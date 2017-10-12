@@ -23,4 +23,4 @@ Lists below contain links relevant to specific materials.
 ## Metal-ammonia solutions
 * [Review 1](https://github.com/HMG-UCL/Wiki/blob/master/met-amm-solns.pdf) - By Mitch
 * See Thompson book
-* [Mott](Metal-ammonia solutions) review
+* [Metal-ammonia solutions](http://www.tandfonline.com/doi/abs/10.1080/00018736900101377?journalCode=tadp20) Mott review
