@@ -2,17 +2,24 @@
 
 ## Current post
 
+Post Doctoral Research Associate in HiPerDuCT at Imperial College London Chemistry
+
 ## Education & career
-* Undergraduate Degree
-* PhD
-* Post-docs
+* 2005 - 2010 - MSci - UCL Physics
+* 2010 - 2015 - PhD - UCL Physics - Neal Skipper
+* 2015 - 2017 - Post Doctoral Research Fellow at UCL Chemistry 
 
 ## Research summary
 
+Likes nanotubes and Monte Carlo
+
 ## Contact details & links
-* Webpage: 
-* Email: 
+* Email: d.buckley10@imperial.ac.uk
 
 ## Publications
 
+
+
 ## Personal profile
+
+I like trains.
