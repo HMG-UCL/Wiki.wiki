@@ -11,8 +11,9 @@
 * ### [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
 * ### [Washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
 # [Group Members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
-* ### [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 * ### [Neal Skipper](https://github.com/HMG-UCL/Wiki/wiki/Members-Neal-Skipper)
+* ### [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
+
 
 # [Literature and Theory](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
 * ### [Material Specific](https://github.com/HMG-UCL/Wiki/wiki/Lit-Material-specific-literature-and-theory)
