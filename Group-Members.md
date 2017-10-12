@@ -15,7 +15,7 @@ PhD students:
 * [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) (C.H)
 * [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy) (C.H)
 * [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) (C.H)
-* [David Ingram](https://github.com/HMG-UCL/Wiki/wiki/David-Ingram) (N.S.)
+* [David](https://github.com/HMG-UCL/Wiki/wiki/David-Ingram) (N.S.)
 * [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) (N.S.)
 * [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) (C.H)
 
