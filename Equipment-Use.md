@@ -7,6 +7,8 @@ Equipment in Physics:
 * [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
 * [Glassware washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
 
+For equipment booking, visit the booking [page](https://teamup.com/kscc2ebeca0ad75554).
+
 External equipment contact links (talk to Chris and other PhD students first). Not available for Masters students!:
 * TEM and SEM: s.firth@ucl.ac.uk  Steve Firth
 * Powder capillary XRD : martin.vickers@ucl.ac.uk  Martin Vickers
