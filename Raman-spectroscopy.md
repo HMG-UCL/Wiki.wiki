@@ -9,7 +9,7 @@ Some useful resources:
 This comprehensive book (cited in the above review) contains detailed information about theory and experimental data on Raman spectroscopy of graphene, graphite and carbon nanotubes. It has many references to relevant research papers. The first few chapters provide an introduction to the electronic and vibrational structure of these materials and to Raman scattering. Please note that the book was published in 2011 and some new developments probably happened since then. Access to the electronic version is available for free via UCL Wi-Fi or VPN (use the link above). 
 
 3. Review paper: [R Saito et al 2016 J. Phys.: Condens. Matter 28 353002](https://doi.org/10.1088/0953-8984/28/35/353002).
-A review paper about Raman spectroscopy of TMDs published in 2016.
+A review paper about Raman spectroscopy of TMDs, published in 2016.
 
 
 
