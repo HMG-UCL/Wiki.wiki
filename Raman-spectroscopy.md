@@ -2,7 +2,7 @@ Raman spectroscopy is widely used in characterisation of nanomaterials, includin
 
 Some useful resources:
 
-1. [Szymon's literature review](PASTE FILE LINK HERE) about Raman spectroscopy of carbon nanotubes, graphene and transition metal dichalcogenides (TMDs).
+1. [Szymon's literature review](LINK) about Raman spectroscopy of carbon nanotubes, graphene and transition metal dichalcogenides (TMDs).
 [Szymon Bartus](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) (a current PhD student) wrote this literature review in 2014 as an assignment during his undergraduate degree. The review contains a short biography of C. V. Raman, simple introduction to Raman scattering, origin of the most important peaks in the spectra of carbon nanotubes, graphene and TMDs, and what information can be obtained from them. Please note that there may be mistakes in it.
 
 2. Book ["Raman Spectroscopy in Graphene Related Systems" (A. Jorio, R. Saito, G. Dresselhaus, M. S. Dresselhaus)](http://onlinelibrary.wiley.com/book/10.1002/9783527632695).
