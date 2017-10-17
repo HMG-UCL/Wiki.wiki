@@ -11,7 +11,7 @@ This comprehensive book (cited in the above review) contains detailed informatio
 3. Review paper: [R Saito et al 2016 J. Phys.: Condens. Matter 28 353002](https://doi.org/10.1088/0953-8984/28/35/353002).
 A review paper about Raman spectroscopy of TMDs, published in 2016.
 
-4. Book ["Introductory Raman Spectroscopy" (J. R. Ferraro, K. Nakamoto, C. W. Brown)](http://www.sciencedirect.com/science/book/9780122541056)
+4. Book ["Introductory Raman Spectroscopy" (J. R. Ferraro, K. Nakamoto, C. W. Brown)](http://www.sciencedirect.com/science/book/9780122541056).
 A general textbook about Raman spectroscopy.
 
 
