@@ -1,4 +1,4 @@
-![Nanostructured Materials Group](Wiki/logo.png)
+![Nanostructured Materials Group](https://github.com/HMG-UCL/Wiki/logo.png)
 
 # [Home](https://github.com/HMG-UCL/Wiki/wiki)
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
