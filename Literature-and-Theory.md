@@ -10,4 +10,4 @@ Broad areas:
 * [Simulations](https://github.com/HMG-UCL/Wiki/wiki/Lit-Simulations)
 * [Solvation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
-* [Literature](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
+* [Literature from lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
