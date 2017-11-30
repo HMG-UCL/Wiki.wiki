@@ -3,15 +3,15 @@
 ## Current post
 
 ## Education & career
-* Undergraduate Degree
-* PhD
+* Chemistry, Oxford
+* Physics & Astronomy, UCL
 * Post-docs
 
 ## Research summary
 
 ## Contact details & links
 * Webpage: 
-* Email: 
+* Email: patrick.cullen.10@ucl.ac.uk
 
 ## Publications
 
