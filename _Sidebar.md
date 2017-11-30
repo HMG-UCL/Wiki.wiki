@@ -25,5 +25,6 @@
 # [Admin](https://github.com/HMG-UCL/Wiki/wiki/Admin)
 * ### [Getting Started](https://github.com/HMG-UCL/Wiki/wiki/Admin-Getting-Started)
 * ### [Common Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
+* ### [Coffee Machine](https://github.com/HMG-UCL/Wiki/wiki/Coffee-Machine)
 * ### [Useful Contacts](https://github.com/HMG-UCL/Wiki/wiki/Admin-Useful-Contacts)
 # [Lab Meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
