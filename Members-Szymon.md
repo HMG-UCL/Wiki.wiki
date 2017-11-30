@@ -1,5 +1,5 @@
 # Szymon Bartus
-<img src="https://raw.githubusercontent.com/HMG-UCL/Wiki/master/Szymon.JPG?token=AeagfOAg6zhYdZzIVoqeD1-BVCRD2wgwks5Z51ewwA%3D%3D" width="200">
+<img src="https://github.com/HMG-UCL/Wiki/blob/master/Szymon.JPG" width="150">
 
 ## Current post
 
@@ -17,7 +17,7 @@ The main goal of my research project is synthesis and characterisation of atomic
 * Email: s.bartus.16@ucl.ac.uk, sz.bartus@gmail.com
 
 ## Publications
-(none so far)
+
 
 ## Personal profile
 During my undergraduate degree, I spent 12 months on an internship at Element Six Ltd in Harwell, Oxfordshire, UK where I worked on two novel methods of diamond synthesis and on sintered diamond materials. In addition to my science and technology interests, I am an active glider pilot.
