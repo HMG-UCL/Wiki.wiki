@@ -6,8 +6,8 @@ The primary consideration is to keep the interior of the machine clean. When lef
 **User manuals**
 Interestingly enough, De'Longhi has published two slightly different user manuals for this model, each of them in two parts:
 1. Standard manual.
-Part 1 (schematic)
-Part 2
+[Part 1 (schematic)](https://github.com/HMG-UCL/Wiki/blob/master/A2-5713212681.pdf)
+[Part 2](https://github.com/HMG-UCL/Wiki/blob/master/GB-5713212681.pdf)
 2. Colorful international manual.
-Part 1 (schematic)
-Part 2
+[Part 1 (schematic)](https://github.com/HMG-UCL/Wiki/blob/master/A2-5732138500.pdf)
+[Part 2](https://github.com/HMG-UCL/Wiki/blob/master/GB-5732138500.pdf)
