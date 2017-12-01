@@ -4,7 +4,7 @@ The coffee machine in office F10b is De'Longhi Magnifica ESAM4200.S. It is a "be
 
 **Rules for using**
 
-The primary consideration is to keep the interior of the machine clean. When left dirty for extended time, mold will develop. **The machine needs to be cleaned at the end of each day of use.** This is typically done by the last person using it. In order to clean the interior, open the front door, slide the tray out, dispose of waste coffee in the waste coffee container and then wash both the tray and waste container in the sink. Leave them to dry on the dryer overnight. Also:
+The primary consideration is to keep the interior of the machine clean. When left dirty for extended time, mold will develop. **The machine needs to be cleaned at the end of each day of use.** This is typically done by the last person using it. In order to clean the interior, open the front door, slide the tray out, dispose of waste coffee in the waste coffee container and then wash both the tray and waste container in the sink. Leave them to dry on the dryer overnight. Also, please:
 1. Use filtered water for topping up the water tank. 
 2. Once a coffee pack is open, store it sealed in the fidge.
 3. Please contribute to the costs of buying new coffee.
