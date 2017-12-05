@@ -8,6 +8,8 @@ The primary consideration is to keep the interior of the machine clean. When lef
 1. Use filtered water for topping up the water tank. 
 2. Once a coffee pack is open, store it sealed in the fidge.
 3. Contribute to the costs of buying new coffee.
+4. Perform descaling as soon as practical if descaling warning light is on (see the manuals below for step by step instructions).
+5. Report any faults to other group members so that we can either fix it ourselves or contact De'Longhi service.
 
 **User manuals**
 
