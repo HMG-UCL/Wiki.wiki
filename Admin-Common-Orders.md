@@ -10,6 +10,7 @@ Update if any items or details are missing. A list below details common items an
 * Vials
 * Jars
 * Glass slides
+* Label printer tape
 * Ethanol
 * IPA
 * Acetone
