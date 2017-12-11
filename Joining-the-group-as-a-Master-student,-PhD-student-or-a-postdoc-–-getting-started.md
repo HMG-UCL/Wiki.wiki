@@ -47,7 +47,7 @@ AFM – available at the London Centre of Nanotechnology (LCN) – Richard Thoro
 capillary powder XRD - available at the Department of Chemistry – Martin Vickers (martin.vickers@ucl.ac.uk)  
 Lists of analytical equipment are usually easily found on departmental websites. 
 
-If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by Swagelok company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
+If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by [Swagelok](http://www.swagelok.com) company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
 
 ## 3. IT matters.
 IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage and remote printing) are handled by the [Information Services Division (ISD)](http://www.ucl.ac.uk/isd).
