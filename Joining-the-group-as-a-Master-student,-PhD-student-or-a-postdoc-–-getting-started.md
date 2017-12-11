@@ -128,9 +128,11 @@ ELEC211P Introduction to Nanotechnology
 ELEC313P Advanced Nanotechnology and Nanosystems   
 
 5.3. Journal clubs.
+
 [Thomas Young Centre](https://www.thomasyoungcentre.org/) has a journal club (see [poster](https://github.com/HMG-UCL/Wiki/blob/master/TYC%20club%20poster.JPG)) where PhD students (and sometimes other researchers) discuss a chosen research paper every week. The papers are usually about computational studies of materials. The club meets at 11:00 AM every Wednesday during terms, in A13, 4th floor, Physics Building. No registration is required, but you will need to sign up to the TYC newsletter (see above) to receive information about the papers to be discussed.
 
 5.4. Online courses from other universities.
+
 [edX](https://www.edx.org/)
 Graphene Science and Technology
 Electronic, Optical and Magnetic Properties of Materials 
