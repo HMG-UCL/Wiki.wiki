@@ -143,7 +143,7 @@ Fundamentals of Nanoelectronics: Basic Concepts
 Nanotechnology: A Maker’s Course  
 Nanotechnology and Nanosensors
 
-[MIT OCW](https://ocw.mit.edu)
+[MIT OpenCourseWare](https://ocw.mit.edu)
 
 [nanoHUB](https://nanohub.org/)  
 Plenty of nanoscience and nanotechnology courses in Resources -> Courses and in Nanohub-U sections. 
