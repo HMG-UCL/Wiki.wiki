@@ -32,5 +32,19 @@ Safety Handbook of the Department of Physics and Astronomy can be found [on the 
 
 1.7. CMMP-specific requirements and documents. The Condensed Matter and Materials Physics (CMMP) section has a dedicated [website on safety](http://www.ucl.ac.uk/~ucapnsz/safety.html) in CMMP laboratories (F7, F8, F10c etc.). Most importantly, the website contains laboratory-specific local rules and risk assessments, which you need to read before starting your work there. Before starting you will also need to fill in and sign the CMMP Work Permit form.
 
-
 The final note here is that it’s a good idea to speak up. After all, you may have more experience with certain techniques and equipment than others in our group. If you see a procedure which you have a strong reason to believe is risky, please voice your concerns. Similarly, if you notice that some safety measures are excessive, please also speak up. If you know that there is way to do the same thing easier and quicker, tell us – we would love to learn it!
+
+
+## 2. Equipment training.
+Some equipment in our labs requires training before you can use it on your own. See [Equipment Use]() section for more details. In particular:  
+X-ray powder diffractometers - Neal Skipper will provide training around October every year, contact him for details  
+gloveboxes - training can be given by any trained PhD student or postdoc  
+vacuum pumps - training in use and maintenance can be given by anybody who has been trained in maintenance
+
+If you are interested in using equipment not available in our own labs, you will need to contact relevant people to schedule training, for example:  
+TEM and SEM – available at the Department of Chemistry (but not only) – Steve Firth (s.firth@ucl.ac.uk)  
+AFM – available at the London Centre of Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
+capillary powder XRD - available at the Department of Chemistry – Martin Vickers (martin.vickers@ucl.ac.uk)  
+Lists of analytical equipment are usually easily found on departmental websites. 
+
+If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by Swagelok company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
