@@ -57,7 +57,7 @@ After obtaining your UCL login you will probably benefit from:
 2. [Print@UCL access](http://www.ucl.ac.uk/isd/services/print-copy-scan). This service allows to remotely use many shared printers and scanners at UCL. In particular, the high quality printer/scanner in room E21, Physics Building.
 
 It’s essential to be on mailing lists of every UCL department (or unit) you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
-Laboratory F10c user mailing list, which is a _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
+laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
 Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
 Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
 London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
