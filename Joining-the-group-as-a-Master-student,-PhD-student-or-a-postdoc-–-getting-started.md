@@ -1,7 +1,7 @@
 Welcome to our group! In this section you can find useful information about starting your work.
 
 ## 1. Safety matters.
-1.1. Compulsory online safety courses. You will need to complete the following online courses before starting your work (available through the UCL [Moodle](https://moodle.ucl.ac.uk) learning platform):  
+1.1. Compulsory online safety courses. You will need to complete the following online courses before starting your work (available through the [UCL Moodle](https://moodle.ucl.ac.uk) learning platform):  
 [UCL Safety Induction](https://moodle.ucl.ac.uk/enrol/index.php?id=38969)  
 [Basic Fire Safety](https://moodle.ucl.ac.uk/enrol/index.php?id=39149)  
 [Principles of Laboratory Safety](https://moodle.ucl.ac.uk/enrol/index.php?id=39173)  
