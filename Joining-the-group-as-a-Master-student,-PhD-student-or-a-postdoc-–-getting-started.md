@@ -11,7 +11,7 @@ Welcome to our group! In this section you can find useful information about star
 Department of Physics and Astronomy – Lee Bebbington (l.bebbington@ucl.ac.uk)  
 Department of Chemistry – Brian Kavanagh (b.kavanagh@ucl.ac.uk)  
 London Centre of Nanotechnology (LCN) – Paul Cassell (p.cassell@ucl.ac.uk)  
-The form to fill in can be found [here](http://www.ucl.ac.uk/estates/safetynet/guidance/induction/index.htm). At the Department of Chemistry, you will also need to enrol in the Moodle course "UCL Department of Chemistry Safety Page” and do all the steps described there. Passing a local safety induction is needed to obtain a card access to a given building.
+The form to fill in can be found [here](http://www.ucl.ac.uk/estates/safetynet/guidance/induction/index.htm). At the Department of Chemistry, you will also need to enrol in the Moodle course [UCL Department of Chemistry Safety Page](https://moodle.ucl.ac.uk/course/view.php?id=40551) and do all the steps described there. Passing a local safety induction is needed to obtain a card access to a given building.
 
 1.3. Local fire inductions. Similarly to above, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details. You will need to fill in form  [UCL Fire TN 086](http://www.ucl.ac.uk/estates/maintenance/fire/documents/UCLFire_TN_086.pdf) during the induction. See also [UCL Fire TN 086a](http://www.ucl.ac.uk/estates/maintenance/fire/documents/UCLFire_TN_086a.pdf) for guidance.
 
@@ -90,9 +90,9 @@ Atomic Force Microscopy (AFM) training course. This short course is run periodic
 Transferable Skills for Chemists. This online course, aimed at both undergraduate and graduate students, provides basic training in interpretation of data from different analytical techniques, e.g. XPS, mass spectrometry, powder XRD, UV-vis spectroscopy and also in using Origin software and basic programming. Contact Chris Blackman (c.blackman@ucl.ac.uk) to enrol.
 
 Courses for the [MSc Nanotechnology](http://www.ee.ucl.ac.uk/masters/msc-nano) program. Course list and syllabi are on the program website. Examples:
-NANOGC02 Physical Science for Nanotechnology
-NANOGC03 Experimental Techniques for Nanotechnology (a laboratory course)
-NANOGC06 Electrical Transport in Nanosystems
+NANOGC02 Physical Science for Nanotechnology   
+NANOGC03 Experimental Techniques for Nanotechnology (a laboratory course)   
+NANOGC06 Electrical Transport in Nanosystems   
 
 Courses [listed on Thomas Young Centre website](https://www.thomasyoungcentre.org/students/courses/) (most of them offered by other London-based universities). 
 
