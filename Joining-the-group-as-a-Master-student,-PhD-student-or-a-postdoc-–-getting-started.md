@@ -134,13 +134,13 @@ ELEC313P Advanced Nanotechnology and Nanosystems
 5.4. Online courses from other universities.
 
 [edX](https://www.edx.org/)  
-Graphene Science and Technology
-Electronic, Optical and Magnetic Properties of Materials 
-Nanotechnology: Fundamentals of Nanotransistors
+Graphene Science and Technology   
+Electronic, Optical and Magnetic Properties of Materials   
+Nanotechnology: Fundamentals of Nanotransistors  
 Fundamentals of Nanoelectronics: Basic Concepts
 
 [Coursera](https://www.coursera.org/)  
-Nanotechnology: A Maker’s Course
+Nanotechnology: A Maker’s Course  
 Nanotechnology and Nanosensors
 
 [MIT OCW](https://ocw.mit.edu)
@@ -148,9 +148,25 @@ Nanotechnology and Nanosensors
 [nanoHUB](https://nanohub.org/)  
 Plenty of nanoscience and nanotechnology courses in Resources -> Courses and in Nanohub-U sections. 
 
-Solid State Physics course by Steven H. Simon at University of Oxford:
+Solid State Physics course by Steven H. Simon at University of Oxford:  
 [2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)  
 [2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)  
 
+
+## 6. Group meetings and social get-togethers. 
+Group meeting are normally held every two weeks and are announced by email. They are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members. See the [lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings) page for details. 
+
+In addition to that, the CMMP section has a weekly “CMMP tea” meeting on Wednesday afternoons for socialising. Free coffee, tea and sweets are usually provided. Also announced by email.
+
+
+## 7. Laboratory notebooks and other record keeping.
+During any research work, including a Master project, PhD project or postdoctoral research it’s essential to keep records of your results and observations which can be easily accessed later. 
+Our department and our group don’t have any formal requirements on laboratory notebooks, but maintaining a proper notebook is in everybody’s best interest. It’s also worth taking notes outside the laboratory, e.g. when doing data analysis, simulations, literature search or even searching for suppliers. Some advice on how to keep a good laboratory notebook:  
+[Colin Purrington's blog](https://colinpurrington.com/tips/lab-notebooks) (aimed at biological researchers, but much advice is applicable elsewhere)  
+[Aerogel.org](http://www.aerogel.org/?p=814)   
+
+Personally, I (SB) use two notebooks: one for laboratory work and the other for all other work-related notes (data analysis, literature, notes from seminars etc.). I intend to photograph them periodically to have a backup copy.
+
+Also, obviously, you should back up your computer files often.
 
 
