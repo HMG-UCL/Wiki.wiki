@@ -133,24 +133,24 @@ ELEC313P Advanced Nanotechnology and Nanosystems
 
 5.4. Online courses from other universities.
 
-[edX](https://www.edx.org/)
+[edX](https://www.edx.org/)  
 Graphene Science and Technology
 Electronic, Optical and Magnetic Properties of Materials 
 Nanotechnology: Fundamentals of Nanotransistors
 Fundamentals of Nanoelectronics: Basic Concepts
 
-[Coursera](https://www.coursera.org/)
+[Coursera](https://www.coursera.org/)  
 Nanotechnology: A Maker’s Course
 Nanotechnology and Nanosensors
 
 [MIT OCW](https://ocw.mit.edu)
 
-[nanoHUB](https://nanohub.org/)
+[nanoHUB](https://nanohub.org/)  
 Plenty of nanoscience and nanotechnology courses in Resources -> Courses and in Nanohub-U sections. 
 
 Solid State Physics course by Steven H. Simon at University of Oxford:
-[2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)
-[2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)
+[2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)  
+[2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)  
 
 
 
