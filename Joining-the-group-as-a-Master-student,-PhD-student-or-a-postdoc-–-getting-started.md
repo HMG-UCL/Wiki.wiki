@@ -77,3 +77,78 @@ As you will see, the MyFinance system is not particularly user-friendly, so if y
 
 Travel reimbursements (e.g. for conferences) should be made using a dedicated form – contact the CMMP Finance Administrator for more details.
 
+## 5. Potentially useful courses and journal clubs.
+Students at Centres for Doctoral Training (CDTs) might already be required to attend certain courses. Other postgraduate students and postdocs are not required to take any subject-specific classes, but it may be worth considering attending some courses relevant to your work.
+
+5.1. Postgraduate courses.
+
+PHASG473 Electronic Structure Methods for Materials Modelling. This course is aimed at early postgraduate students interested in computational materials research and covers the basics of electronic structure (especially DFT) and molecular dynamics calculations. The course is offered annually in Term 2 (January – April). Contact the course administrator (Jochen Blumberger, j.blumberger@ucl.ac.uk) to enrol. The course is not examined.
+
+Atomic Force Microscopy (AFM) training course. This short course is run periodically at the LCN to provide basic training in AFM. It consists of two lectures, three laboratory sessions and an exam session. Passing the exam allows to use the AFM instruments in the LCN labs. Contact Richard Thorogate (r.thorogate@ucl.ac.uk) for schedule and enrolment.
+
+Transferable Skills for Chemists. This online course, aimed at both undergraduate and graduate students, provides basic training in interpretation of data from different analytical techniques, e.g. XPS, mass spectrometry, powder XRD, UV-vis spectroscopy and also in using Origin software and basic programming. Contact Chris Blackman (c.blackman@ucl.ac.uk) to enrol.
+
+Courses for the [MSc Nanotechnology program](http://www.ee.ucl.ac.uk/masters/msc-nano) program. Course list and syllabi are on the program website. Examples:
+NANOGC02 Physical Science for Nanotechnology
+NANOGC03 Experimental Techniques for Nanotechnology (a laboratory course)
+NANOGC06 Electrical Transport in Nanosystems
+
+Courses [listed on Thomas Young Centre website](https://www.thomasyoungcentre.org/students/courses/) (most of them offered by other London-based universities). 
+
+Courses for [postgraduate master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/postgraduate/masters). Example: 
+CHEMGM03/CHEMGM04 Simulation Methods in Materials Chemistry
+
+In addition to the above, the UCL Doctoral School offers a range of courses for all UCL postgraduate students called [Doctoral Skills Development Programme](https://doctoral-skills.ucl.ac.uk/). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching).
+
+5.2. Undergraduate courses.
+
+Registration for undergraduate courses is normally not possible, but you might be interested in attending them not for credit. Contact the organizers for schedules and access to materials. The course pages can be easily found on [Moodle](https://moodle.ucl.ac.uk/).
+
+Physics. Course lists and syllabi can be found [here](http://www.ucl.ac.uk/physics-astronomy/intranet/current-students/undergraduate) (under “syllabus and module descriptions”). See also the Intercollegiate MSci courses, which are offered by other London universities.  
+year 3:  
+PHAS3225 Solid State Physics (Term 2: January - March). A course in introductory solid state physics, taught by CMMP staff. Can be useful for people who didn’t learn much solid state physics before, for example PhD students who graduated from chemistry programs. See also the Solid State Physics course at the University of Oxford below.
+PHAS3447 Materials and Nanomaterials (Term 2).  
+year 4:  
+PHASM/G472 Order and Excitations in Condensed Matter (Term 2).  
+PHASM/G047 Physics of Advanced Materials (Term 2).  
+PHASM/G048 Theoretical Condensed Matter (Term 1).  
+
+Chemistry. Course lists and syllabi can be found [here](https://www.ucl.ac.uk/chemistry/undergraduate/synopses).  
+year 2:  
+CHEM2001 Chemistry of Materials  
+year 3:  
+CHEM3401 New Directions in Materials Chemistry  
+year 4:  
+CHEMM004 Intense Radiation Sources for Chemistry  
+CHEMM103 Microstructural Control in Materials Science  
+
+Electronic and Electrical Engineering. [Course list and syllabi](http://www.ee.ucl.ac.uk/undergraduate/course-syllabi)
+(may be out of date).  
+ELEC211P Introduction to Nanotechnology   
+ELEC313P Advanced Nanotechnology and Nanosystems   
+
+5.3. Journal clubs.
+[Thomas Young Centre](https://www.thomasyoungcentre.org/) has a journal club (see [poster](https://github.com/HMG-UCL/Wiki/blob/master/TYC%20club%20poster.JPG)) where PhD students (and sometimes other researchers) discuss a chosen research paper every week. The papers are usually about computational studies of materials. The club meets at 11:00 AM every Wednesday during terms, in A13, 4th floor, Physics Building. No registration is required, but you will need to sign up to the TYC newsletter (see above) to receive information about the papers to be discussed.
+
+5.4. Online courses from other universities.
+[edX](https://www.edx.org/)
+Graphene Science and Technology
+Electronic, Optical and Magnetic Properties of Materials 
+Nanotechnology: Fundamentals of Nanotransistors
+Fundamentals of Nanoelectronics: Basic Concepts
+
+[Coursera](https://www.coursera.org/)
+Nanotechnology: A Maker’s Course
+Nanotechnology and Nanosensors
+
+[MIT OCW](https://ocw.mit.edu)
+
+[nanoHUB](https://nanohub.org/)
+Plenty of nanoscience and nanotechnology courses in Resources -> Courses and in Nanohub-U sections. 
+
+Solid State Physics course by Steven H. Simon at University of Oxford:
+[2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)
+[2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)
+
+
+
