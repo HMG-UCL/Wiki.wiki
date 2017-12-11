@@ -36,7 +36,7 @@ The final note here is that it’s a good idea to speak up. After all, you may h
 
 
 ## 2. Equipment training.
-Some equipment in our labs requires training before you can use it on your own. See [Equipment Use]() section for more details. In particular:  
+Some equipment in our labs requires training before you can use it on your own. See [Equipment Use](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use) section for more details. In particular:  
 X-ray powder diffractometers - Neal Skipper will provide training around October every year, contact him for details  
 gloveboxes - training can be given by any trained PhD student or postdoc  
 vacuum pumps - training in use and maintenance can be given by anybody who has been trained in maintenance
