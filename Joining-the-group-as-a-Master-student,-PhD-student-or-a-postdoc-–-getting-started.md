@@ -85,7 +85,7 @@ Students at Centres for Doctoral Training (CDTs) might already be required to at
 
 PHASG473 Electronic Structure Methods for Materials Modelling. This course is aimed at early postgraduate students interested in computational materials research and covers the basics of electronic structure (especially DFT) and molecular dynamics calculations. The course is offered annually in Term 2 (January – April). Contact the course administrator (Jochen Blumberger, j.blumberger@ucl.ac.uk) to enrol. The course is not examined.
 
-Atomic Force Microscopy (AFM) training course. This short course is run periodically at the LCN to provide basic training in AFM. It consists of two lectures, three laboratory sessions and an exam session. Passing the exam allows to use the AFM instruments in the LCN labs. Contact Richard Thorogate (r.thorogate@ucl.ac.uk) for schedule and enrolment.
+Atomic Force Microscopy (AFM) training course. This short course is run periodically at the LCN to provide basic training in AFM. It consists of two lectures, three laboratory sessions and an exam session. Passing the exam allows to use the AFM instruments in the LCN labs. Contact Richard Thorogate (r.thorogate@ucl.ac.uk) for schedule and enrollment.
 
 Transferable Skills for Chemists. This online course, aimed at both undergraduate and graduate students, provides basic training in interpretation of data from different analytical techniques, e.g. XPS, mass spectrometry, powder XRD, UV-vis spectroscopy and also in using Origin software and basic programming. Contact Chris Blackman (c.blackman@ucl.ac.uk) to enrol.
 
