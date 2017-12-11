@@ -88,7 +88,7 @@ Atomic Force Microscopy (AFM) training course. This short course is run periodic
 
 Transferable Skills for Chemists. This online course, aimed at both undergraduate and graduate students, provides basic training in interpretation of data from different analytical techniques, e.g. XPS, mass spectrometry, powder XRD, UV-vis spectroscopy and also in using Origin software and basic programming. Contact Chris Blackman (c.blackman@ucl.ac.uk) to enrol.
 
-Courses for the [MSc Nanotechnology program](http://www.ee.ucl.ac.uk/masters/msc-nano) program. Course list and syllabi are on the program website. Examples:
+Courses for the [MSc Nanotechnology](http://www.ee.ucl.ac.uk/masters/msc-nano) program. Course list and syllabi are on the program website. Examples:
 NANOGC02 Physical Science for Nanotechnology
 NANOGC03 Experimental Techniques for Nanotechnology (a laboratory course)
 NANOGC06 Electrical Transport in Nanosystems
