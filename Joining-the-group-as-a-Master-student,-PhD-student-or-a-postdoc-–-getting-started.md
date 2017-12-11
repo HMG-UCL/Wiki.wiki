@@ -60,7 +60,7 @@ It’s essential to be on mailing lists of every UCL department (or unit) you wo
 Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
 Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
 London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
-Thomas Young Centre – sign up using [online form](http://eep.com/rAjZf)  
+Thomas Young Centre – sign up using [online form](http://eepurl.com/rAjZf)  
 
 Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask.
 
