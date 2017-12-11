@@ -22,8 +22,8 @@ The form to fill in can be found [here](http://www.ucl.ac.uk/estates/safetynet/g
 * [Chem Eng Compressed Gas Safety](https://moodle.ucl.ac.uk/course/view.php?id=40825) online course and the accompanying practical course – this course is organised by the DSO of the Department of Chemical Engineering (Simon Barras, s.barras@ucl.ac.uk) and covers building and use of laboratory-scale compressed gas systems. Please contact him for details.
 
 1.5. Risk assessments. As you learned in online courses (1.1), before starting any laboratory work at UCL, a risk assessment (RA) must exist covering that work. The details of how a RA is prepared might differ among UCL departments (see the departmental safety handbooks – section 1.6.). In particular:  
-Department of Physics and Astronomy. Work is covered by online risk assessment forms on [RiskNET](http://www.ucl.ac.uk/estates/safetynet/) website, which may be supplemented by laboratory-specific risk assessments (for example RAs for CMMP laboratories – see 1.7).   
-Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthetic experiments, which have their own compact, paper-based RA form. See the departmental safety handbook for details (below).  
+* Department of Physics and Astronomy. Work is covered by online risk assessment forms on [RiskNET](http://www.ucl.ac.uk/estates/safetynet/) website, which may be supplemented by laboratory-specific risk assessments (for example RAs for CMMP laboratories – see 1.7).   
+* Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthetic experiments, which have their own compact, paper-based RA form. See the departmental safety handbook for details (below).  
 If you are not sure about how to submit a RA form for your experiment or what to include, please talk to your supervisor or person responsible for given laboratory.
 
 1.6 Departmental safety handbooks. Most departments have safety handbooks, which describe safety-related procedures including risk assessments, laboratory working hours and policies on lone working.   
@@ -57,11 +57,11 @@ After obtaining your UCL login you will probably benefit from:
 2. [Print@UCL access](http://www.ucl.ac.uk/isd/services/print-copy-scan). This service allows to remotely use many shared printers and scanners at UCL. In particular, the high quality printer/scanner in room E21, Physics Building.
 
 It’s essential to be on mailing lists of every UCL department (or unit) you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
-laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
-Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
-Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
-London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
-Thomas Young Centre – sign up using [this online form](http://eepurl.com/rAjZf)  
+* laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so * just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
+* Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
+* Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
+* London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
+* Thomas Young Centre – sign up using [this online form](http://eepurl.com/rAjZf)  
 
 Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask.
 
