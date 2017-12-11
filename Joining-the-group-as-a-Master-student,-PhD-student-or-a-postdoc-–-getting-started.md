@@ -48,3 +48,32 @@ capillary powder XRD - available at the Department of Chemistry – Martin Vicke
 Lists of analytical equipment are usually easily found on departmental websites. 
 
 If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by Swagelok company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
+
+## 3. IT matters.
+IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage and remote printing) are handled by the [Information Services Division (ISD)](http://www.ucl.ac.uk/isd).
+
+After obtaining your UCL login you will probably benefit from:
+1. [Virtual private network (VPN) access](http://www.ucl.ac.uk/isd/services/get-connected/remote-working/vpn). This will allow you to access the Internet via the UCL network from outside the campus, so all literature databases will be accessible just like when using the UCL Wi-Fi.
+2. [Print@UCL access](http://www.ucl.ac.uk/isd/services/print-copy-scan). This service allows to remotely use many shared printers and scanners at UCL. In particular, the high quality printer/scanner in room E21, Physics Building.
+
+It’s essential to be on mailing lists of every UCL department (or unit) you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
+Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
+Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
+London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
+Thomas Young Centre – sign up using online form (http:// eep.com/rAjZf)  
+
+Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask.
+
+## 4. Purchasing and reimbursements.
+All items or services funded by the university should be ordered through the [UCL MyFinance](https://www.ucl.ac.uk/finance/myfinance) system. You will need to know what funding codes to use for the purchase (there are always three codes: project, task and award). Some items or services can be bought from the group budget while others will need to be bought from your own allocated budget (see [Common Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders) for examples). 
+
+The website for placing orders is called iProcurement and you can easily access it from MyFinance home page (compass icon -> UCL iProcurement -> iProcurement Home Page). The easiest way to purchase items is to find them in one of the three stores listed (Shop -> Stores): UCL eMarket Place, RS Components (the link redirects to the RS website) or Anglian Chemicals. At the end of shopping, you will need to go to the checkout and specifiy the Deliver-To Location (use “F60 - Physics & Astro” for deliveries to Physics Building) and funding codes (Update Line -> Billing). You can save these details as default in you account preferences (top bar -> cogwheel icon -> Preferences -> iProcurement Preferences).
+
+Obviously, there will be many items not available in one of the three stores listed in iProcurement. To buy other items, you will need to make a Non-Catalog Request (Shop -> Non-Catalog Request). Non-Catalog Requests can only be made from suppliers in the UCL database – as you will soon find out, the form will not work with any other companies. If you would like to request adding a new company, this is possible, but you will need to follow [this procedure](https://www.ucl.ac.uk/finance/purchasing/new-suppliers).
+
+However, iProcurement can’t be used for ordering goods or services from other UCL departments – for example ordering a lab coat from the Chemistry Stores or commissioning a customized piece of glassware from the Chemistry glassblower. In this case, the payment must be made as an Inter Departmental Transfer (IDT). IDTs can be created on the MyFinance website (home page -> compass icon -> UCL IDTs) but in the CMMP the preferred way is to email the details of each IDT (description, price and funding codes) to the CMMP Finance Administrator (James Gane, james.gane@ucl.ac.uk).
+
+As you will see, the MyFinance system is not particularly user-friendly, so if you have any questions, consult the [help page](https://www.ucl.ac.uk/myfinance/help), ask experienced group members or the CMMP Finance Administrator.
+
+Travel reimbursements (e.g. for conferences) should be made using a dedicated form – contact the CMMP Finance Administrator for more details.
+
