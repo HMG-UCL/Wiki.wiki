@@ -103,7 +103,7 @@ In addition to the above, the UCL Doctoral School offers a range of courses for 
 
 5.2. Undergraduate courses.
 
-Registration for undergraduate courses is normally not possible, but you might be interested in attending them not for credit. Contact the organizers for schedules and access to materials. The course pages can be easily found on [Moodle](https://moodle.ucl.ac.uk/).
+Registration for undergraduate courses is normally not possible for students not enroled in a given program, but you might be interested in attending them not for credit. Contact the organizers for schedules and access to materials. The course pages can be easily found on [Moodle](https://moodle.ucl.ac.uk/).
 
 Physics. Course lists and syllabi can be found [here](http://www.ucl.ac.uk/physics-astronomy/intranet/current-students/undergraduate) (under “syllabus and module descriptions”). See also the Intercollegiate MSci courses, which are offered by other London universities.  
 year 3:  
