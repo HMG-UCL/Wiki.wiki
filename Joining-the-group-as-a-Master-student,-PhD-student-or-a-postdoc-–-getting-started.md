@@ -58,6 +58,7 @@ After obtaining your UCL login you will probably benefit from:
 
 It’s essential to be on mailing lists of every UCL department (or unit) you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
 * laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
+* CMMP mailing list – Denise Ottley (d.ottley@ucl.ac.uk)
 * Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
 * Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
 * London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
