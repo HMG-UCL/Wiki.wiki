@@ -1,5 +1,6 @@
-Welcome to the wiki! Use the links below to navigate.
+Welcome to our group wiki! Use menu on the left or links below to navigate.
 
+* [Getting started](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
 * [Lab procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 * [Group members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
 * [Literature & theory](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
