@@ -21,7 +21,7 @@ Update if any items or details are missing. A list below details common items an
 * Swagelok
 * MCD vacuum
 
-Individual pies of equipment (to be purchased from your own budget):
+Individual pieces of equipment (to be purchased from your own budget):
 * Crystals and powders
 * TEM grids
 * Mica and other substrates
