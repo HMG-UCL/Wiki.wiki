@@ -1,4 +1,4 @@
-Welcome to our group wiki! Use menu on the left or links below to navigate.
+Welcome to our group wiki! Use menu on the right or links below to navigate.
 
 * [Lab procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 * [Group members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
