@@ -22,7 +22,7 @@
 * ### [Simulations](https://github.com/HMG-UCL/Wiki/wiki/Lit-Simulations)
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * ### [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
-# [Administrative](https://github.com/HMG-UCL/Wiki/wiki/Admin)
+# [Administrative](https://github.com/HMG-UCL/Wiki/wiki/Administrative)
 * ### [Getting Started in Our Group](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
 * ### [Common Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
 * ### [Coffee Machine](https://github.com/HMG-UCL/Wiki/wiki/Coffee-Machine)
