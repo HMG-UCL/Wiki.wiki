@@ -109,7 +109,7 @@ Registration for undergraduate courses is normally not possible for students not
 
 Physics. Course lists and syllabi can be found [here](http://www.ucl.ac.uk/physics-astronomy/intranet/current-students/undergraduate) (under “syllabus and module descriptions”). See also the Intercollegiate MSci courses, which are offered by other London universities.  
 year 3:  
-PHAS3225 Solid State Physics (Term 2: January - March). A course in introductory solid state physics, taught by CMMP staff. Can be useful for people who didn’t learn much solid state physics before, for example PhD students who graduated from chemistry programs. See also the Solid State Physics course at the University of Oxford below.
+PHAS3225 Solid State Physics (Term 2: January - March). A course in introductory solid state physics, taught by CMMP staff. Can be useful for people who didn’t learn much solid state physics before, for example PhD students who graduated from chemistry programs. See also the Solid State Physics course at the University of Oxford below.  
 PHAS3447 Materials and Nanomaterials (Term 2).  
 year 4:  
 PHASM472/PHASG472 Order and Excitations in Condensed Matter (Term 2).  
