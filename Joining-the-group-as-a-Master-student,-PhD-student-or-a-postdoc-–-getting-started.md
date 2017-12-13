@@ -150,6 +150,8 @@ Nanotechnology and Nanosensors
 [nanoHUB](https://nanohub.org/)  
 Plenty of nanoscience and nanotechnology courses in Resources -> Courses and in Nanohub-U sections. 
 
+[DoITPoMS](https://www.doitpoms.ac.uk)
+
 Solid State Physics course by Steven H. Simon at University of Oxford:  
 [2015 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2015/condmat.html)  
 [2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)  
