@@ -63,6 +63,7 @@ It’s essential to be on mailing lists of every UCL department (or unit) you wo
 * Department of Chemistry – Nicola Phillips (n.phillips@ucl.ac.uk)   
 * London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
 * Thomas Young Centre – sign up using [this online form](http://eepurl.com/rAjZf)  
+* Soft materials mailing list - Stefan Guldin (s.guldin@ucl.ac.uk)  
 
 Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask.
 
