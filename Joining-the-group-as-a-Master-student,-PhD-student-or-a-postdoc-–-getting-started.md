@@ -29,6 +29,7 @@ If you are not sure about how to submit a RA form for your experiment or what to
 1.6 Departmental safety handbooks. Most departments have safety handbooks, which describe safety-related procedures including risk assessments, laboratory working hours and policies on lone working.   
 Safety Handbook of the Department of Chemistry can be found on the [departmental safety page](http://www.ucl.ac.uk/chemistry/about-us/chem-safety).  
 Safety Handbook of the Department of Physics and Astronomy can be found [on the departmental intranet](https://www.ucl.ac.uk/physics-astronomy/intranet/staff-intranet/handbooks/health_and_safety_handbook_16.pdf) (you may be required to log in).
+Safety Handbook of the LCN is not available at the moment (as it needs updating).  
 
 1.7. CMMP-specific requirements and documents. The Condensed Matter and Materials Physics (CMMP) section has a dedicated [website on safety](http://www.ucl.ac.uk/~ucapnsz/safety.html) in CMMP laboratories (F7, F8, F10c etc.). Most importantly, the website contains laboratory-specific local rules and risk assessments, which you need to read before starting your work there. Before starting you will also need to fill in and sign the CMMP Work Permit form.
 
