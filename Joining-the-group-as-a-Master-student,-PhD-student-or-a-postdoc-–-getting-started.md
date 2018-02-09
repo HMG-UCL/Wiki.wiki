@@ -44,7 +44,7 @@ vacuum pumps - training in use and maintenance can be given by anybody who has b
 
 If you are interested in using equipment not available in our own labs, you will need to contact relevant people to schedule training, for example:  
 TEM and SEM – available at the Department of Chemistry (but not only) – Steve Firth (s.firth@ucl.ac.uk)  
-AFM – available at the London Centre of Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
+AFM – available at the London Centre for Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
 STM - available at the LCN - Neil Curzon (n.curson@ucl.ac.uk)  
 capillary powder XRD - available at the Department of Chemistry – Martin Vickers (martin.vickers@ucl.ac.uk)  
 Lists of analytical equipment are usually easily found on departmental websites. 
