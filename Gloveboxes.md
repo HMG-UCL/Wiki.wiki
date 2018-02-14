@@ -1,11 +1,11 @@
-A glovebox guide can be seen [here](https://github.com/HMG-UCL/Wiki/blob/master/GloveboxTrainingManual.pdf). Please get training before using gloveboxes, and refer to this only as a guide. 
+Our group operates two single person mbraun UNIlab gloveboxes with argon atmosphere. They are suitable for working with oxygen-sensitive and water-sensitive substances, such as alkali metals and graphite intercalation compounds (GICs). One of them is equipped with filters for solvent vapour removal and we call it the "solvent golvebox" (photo above). A training session is needed to use our golveboxes - please arrange one by contacting an experienced PhD student or postdoc.
 
-Masters students: You cannot use the gloveboxes (or labs!) unsupervised. Please get a PhD student from f10a or f10b to supervise you in the lab.
+Note: Periodically we will clean out samples left in communal areas. If samples are not properly labelled they will be thrown away without warning! Samples belonging to people will either be thrown out or returned to their box if easily possible. If you need to leave samples in a communal area, e.g. to settle, please use an experiment in progress form.
 
-Note: Periodically we will clean out samples left in communal areas. If samples are not properly labelled they will be thrown without warning! Samples belonging to people will either be thrown out or returned to their box if easily possible. If you need to leave samples in a communal area, e.g. to settle, please mark it either on an experiment in progress form or on the glovebox whiteboard for sample settling. 
+A short glovebox guide, written by Mitch in 2017, can be seen [here](https://github.com/HMG-UCL/Wiki/blob/master/GloveboxTrainingManual.pdf).
 
-Do not overfill sharps bins, change when full. Trash can be changed via the small port, if you have a large amount of trash please take it out of the glovebox when you are done rather than use the small trash bin.
-
-To add:
-* Manuals and guides for maintenance
-* links to risk assessments
+**User manuals**
+1. Manual which came with the glovebox number 4141 A ("non-solvent glovebox").  
+2. Manual which came with the glovebox number 6713 ("solvent glovebox").
+3. Version 2.0 (07/2013) of UNIlab glovebox manual. May not be 100 % applicable.
+4. Version 4.5 (03/2017) of UNIlab glovebox manual. May not be 100 % applicable.
