@@ -47,7 +47,7 @@ TEM and SEM – available at the Department of Chemistry (but not only) – Stev
 AFM – available at the London Centre for Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
 STM - available at the LCN - Neil Curzon (n.curson@ucl.ac.uk)  
 capillary powder XRD - available at the Department of Chemistry – Martin Vickers (martin.vickers@ucl.ac.uk)  
-Lists of analytical equipment are usually easily found on departmental websites. 
+Lists of analytical equipment are usually easily found on departmental websites (e.g. [list of facilities at the Dept. of Chemistry](http://www.ucl.ac.uk/chemistry/research/research-facilities), [list of facilities at the LCN](https://www.london-nano.com/cleanroom-and-facilities)). 
 
 If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by [Swagelok](http://www.swagelok.com) company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
 
