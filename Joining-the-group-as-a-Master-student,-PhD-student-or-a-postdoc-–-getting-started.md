@@ -177,6 +177,6 @@ Personally, I (SB) use two notebooks: one for laboratory work and the other for 
 
 In the recent few years electronic laboratory notebooks (in form of tablet apps) gained some popularity - see [this article](http://www.nature.com/news/going-paperless-the-digital-lab-1.9881) on Nature website and [these](http://axial.acs.org/2016/07/11/newbies-guide-electronic-lab-notebook/) [two](http://axial.acs.org/2016/11/14/electronic-lab-notebook-options/) articles in ACS Axial.
 
-Also, obviously, you should back up your computer files often.
+Also, obviously, you should back up your computer files often. All students and staff at UCL have allocated network drives for file storage (see [details on the ISD website](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration)).
 
 
