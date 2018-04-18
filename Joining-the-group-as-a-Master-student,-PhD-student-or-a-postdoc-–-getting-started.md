@@ -54,12 +54,13 @@ Our group also has experience in using large central facilities, especially [ISI
 If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by [Swagelok](http://www.swagelok.com) company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
 
 ## 3. IT matters.
-IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage and remote printing) are handled by the [Information Services Division (ISD)](http://www.ucl.ac.uk/isd).
+IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage, software licensing, remote printing) are handled by the [Information Services Division (ISD)](http://www.ucl.ac.uk/isd).
 
 After obtaining your UCL login you will probably benefit from:
 1. [Virtual private network (VPN) access](http://www.ucl.ac.uk/isd/services/get-connected/remote-working/vpn). This will allow you to access the Internet via the UCL network from outside the campus, so all literature databases will be accessible just like when using the UCL Wi-Fi.
 2. [Print@UCL access](http://www.ucl.ac.uk/isd/services/print-copy-scan). This service allows to remotely use many shared printers and scanners at UCL. In particular, the high quality printer/scanner in room E21, Physics Building.
 3. [Filestore@UCL access](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration). All students and staff members can use these network drives for file storage.
+4. [Software in the UCL Software Database](http://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
 
 It’s essential to be on mailing lists of every UCL department (or unit) you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
 * laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
@@ -70,7 +71,7 @@ It’s essential to be on mailing lists of every UCL department (or unit) you wo
 * Thomas Young Centre – sign up using [this online form](http://eepurl.com/rAjZf)  
 * Soft materials mailing list - Stefan Guldin (s.guldin@ucl.ac.uk)  
 
-Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask.
+Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask. ISD also [provides some options](http://www.ucl.ac.uk/isd/services/software-hardware/hardware-purchasing) for hardware purchasing.
 
 ## 4. Purchasing and reimbursements.
 All items or services funded by the university should be ordered through the [MyFinance](https://www.ucl.ac.uk/finance/myfinance) system. You will need to know what funding codes to use for the purchase (there are always three codes: project, task and award). Some items or services can be bought from the group budget while others will need to be bought from your own allocated budget (see [Common Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders) for examples). 
