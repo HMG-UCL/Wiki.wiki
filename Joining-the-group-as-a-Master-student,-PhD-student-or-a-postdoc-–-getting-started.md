@@ -168,7 +168,7 @@ Solid State Physics course by Steven H. Simon at University of Oxford:
 ## 6. Group meetings and social get-togethers. 
 Group meetings are normally held every two weeks and are announced by email. They are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members. See the [lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings) page for details. 
 
-In addition to that, the CMMP section has a weekly “CMMP tea” meeting on Wednesday afternoons for socialising. Free coffee, tea and sweets are usually provided. Also announced by email.
+In addition to that, the CMMP section has a weekly “CMMP tea” meeting on Thursday afternoons for socialising. Free coffee, tea and sweets are usually provided. Also announced by email.
 
 
 ## 7. Laboratory notebooks and other record keeping.
