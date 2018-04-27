@@ -86,7 +86,7 @@ As you will see, the MyFinance system is not particularly user-friendly, so if y
 
 Travel reimbursements (e.g. for conferences) should be made using a dedicated form – contact the CMMP Finance Administrator for more details.
 
-## 5. Potentially useful courses and journal clubs.
+## 5. Useful courses, journal clubs, summer schools and workshops.
 Students at Centres for Doctoral Training (CDTs) might already be required to attend certain courses. Other postgraduate students and postdocs are not required to take any subject-specific classes, but it may be worth considering attending some courses relevant to your work.
 
 5.1. Postgraduate courses.
@@ -164,6 +164,8 @@ Solid State Physics course by Steven H. Simon at University of Oxford:
 [2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)  
 [2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)  
 
+5.5 Workshops and summer schools.  
+(to be added later)
 
 ## 6. Group meetings and social get-togethers. 
 Group meetings are normally held every two weeks and are announced by email. They are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members. See the [lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings) page for details. 
