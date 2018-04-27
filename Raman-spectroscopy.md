@@ -12,7 +12,7 @@ This comprehensive book (cited in the above review) contains detailed informatio
 a) [X. Zhang, X.-F. Qiao, W. Shi, J.-B. Wu, D.-S. Jiang, and P.-H. Tan, Chem. Soc. Rev. 44, 2757 (2015).](http://doi.org/10.1039/c4cs00282b)
 b) [R. Saito, Y. Tatsumi, S. Huang, X. Ling, and M.S. Dresselhaus, J. Phys. Condens. Matter 28, 353002 (2016).](http://doi.org/10.1088/0953-8984/28/35/353002)
 
-4. Review paper about Raman spectroscopy of black phosphorus: [H.B. Ribeiro, M.A. Pimenta, and C.J.S. de Matos, J. Raman Spectrosc. 49, 76 (2018)](http://doi.org/10.1002/jrs.5238)
+4. Review paper about Raman spectroscopy of black phosphorus: [H.B. Ribeiro, M.A. Pimenta, and C.J.S. de Matos, J. Raman Spectrosc. 49, 76 (2018)](http://doi.org/10.1002/jrs.5238).
 
 5. Book ["Introductory Raman Spectroscopy" (J. R. Ferraro, K. Nakamoto, C. W. Brown)](http://www.sciencedirect.com/science/book/9780122541056).
 A general textbook about Raman spectroscopy.
