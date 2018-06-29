@@ -1,11 +1,11 @@
 Click the links below to explore profiles for each group member.
 
-PI's:
+Principal Investigators:
 * [Neal Skipper](https://github.com/HMG-UCL/Wiki/wiki/Members-Neal-Skipper)
 * [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 
 
-Associated post-docs:
+Post-docs and research fellows associated with our group:
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley)
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen)
 * [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller)
