@@ -8,8 +8,8 @@ Postdoctoral research associates (postdocs) and research fellows associated with
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley)
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen)
 * [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller)
-* [Cip Pruneau]
-* [Andrew Seel]
+* Cip Pruneau
+* Andrew Seel
 
 PhD students:
 * [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) (C.H)
