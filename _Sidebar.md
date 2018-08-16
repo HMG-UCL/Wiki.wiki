@@ -7,7 +7,7 @@
 * ###  [Gloveboxes](https://github.com/HMG-UCL/Wiki/wiki/Gloveboxes)
 * ### [Pumps](https://github.com/HMG-UCL/Wiki/wiki/Pumps)
 * ### [Ammonia Rig](https://github.com/HMG-UCL/Wiki/wiki/Equipment-ammonia-rig)
-* ### [Raman](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Raman)
+* ### [Raman spectrometer](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Raman)
 * ### [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
 * ### [Washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
 # [Group Members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
