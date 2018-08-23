@@ -1,4 +1,4 @@
-<img src="https://github.com/HMG-UCL/Wiki/blob/master/Raman%20F19.jpeg" width="400">
+<img src="https://github.com/HMG-UCL/Wiki/blob/master/ramanspectr2.jpeg" width="400">
 
 Our group owns a Renishaw inVia Raman spectrometer, which is currently located in the F19 lab (basement of Physics Building). There are 2 lasers available to use with it: 514 nm/488 nm (green/blue) and 785 nm (near IR) as well as a range of accessories (e.g. cooling stage and different objectives). Raman spectroscopy is widely used in characterisation of different nanomaterials - see the [Raman spectroscopy](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectroscopy) page for overview of literature. The device can also be used for photoluminescence (fluorescence) measurements.
 
