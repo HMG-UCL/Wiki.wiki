@@ -1,8 +1,9 @@
 <img src="https://github.com/HMG-UCL/Wiki/blob/master/Raman%20F19.jpeg" width="400">
 
-Our group owns a Renishaw inVia Raman spectrometer, which is currently located in the F19 lab (basement of Physics Building). There are 2 lasers available to use with it: 514 nm/488 nm and 785 nm as well as a range of accessories (e.g. cooling stage and different objectives). Raman spectroscopy is widely used in characterisation of different nanomaterials - see the [Raman spectroscopy](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectroscopy) page for overview of literature. The device can also be used for photoluminescence (fluorescence) measurements.
+Our group owns a Renishaw inVia Raman spectrometer, which is currently located in the F19 lab (basement of Physics Building). There are 2 lasers available to use with it: 514 nm/488 nm (green/blue) and 785 nm (near IR) as well as a range of accessories (e.g. cooling stage and different objectives). Raman spectroscopy is widely used in characterisation of different nanomaterials - see the [Raman spectroscopy](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectroscopy) page for overview of literature. The device can also be used for photoluminescence (fluorescence) measurements.
 
 A training session with an experienced user is required to use the instrument (for example [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch), [Chris](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard) or [Eliah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah)). The system was bought for 140 thousand pounds in 2006, so please take good care of it!
 
-**User manual**  
-[inVia User Guide](https://github.com/HMG-UCL/Wiki/blob/master/User%20Guide.chm)  - the user manual for both spectrometer and WiRE software, in the HTML help file format (.chm). The manufacturer hasn't provided manuals in any other format. This manual can be also accessed in the WiRE software (Help button).
+**User manuals**  
+[inVia User Guide](https://github.com/HMG-UCL/Wiki/blob/master/User%20Guide.chm)  - the user manual for both spectrometer and the WiRE software, in the HTML help file format (.chm). The manufacturer hasn't provided manuals in any other format. This manual can be also accessed in the WiRE software (Help button).  
+Printed copies of laser manuals can be found near the spectrometer.
