@@ -91,7 +91,7 @@ Students at Centres for Doctoral Training (CDTs) might already be required to at
 
 5.1. Postgraduate courses.
 
-PHASG473 Electronic Structure Methods for Materials Modelling. This course is aimed at early postgraduate students interested in computational materials research and covers the basics of electronic structure (especially DFT) and molecular dynamics calculations. The course is offered annually in Term 2 (January – April). Contact the course administrator (Jochen Blumberger, j.blumberger@ucl.ac.uk) to enrol. The course is not examined.
+PHASG473 Electronic Structure Methods for Materials Modelling. This course is aimed at early postgraduate students interested in computational materials research and covers the basics of electronic structure (especially DFT) and molecular dynamics calculations. The course was recently reorganized and in the 2018-19 academic year it will last from October to March (Terms 1 and 2) - see the [provisional schedule and syllabus](https://github.com/HMG-UCL/Wiki/blob/master/Schedule_TYC%20Materials%20Modelling%20Course.pdf). Contact the course administrator (Jochen Blumberger, j.blumberger@ucl.ac.uk) to enrol. The course is not examined.
 
 Atomic Force Microscopy (AFM) training course. This short course is run periodically at the LCN to provide basic training in AFM. It consists of two lectures, three laboratory sessions and an exam session. Passing the exam allows to use the AFM instruments in the LCN labs. Contact Richard Thorogate (r.thorogate@ucl.ac.uk) for schedule and enrollment.
 
