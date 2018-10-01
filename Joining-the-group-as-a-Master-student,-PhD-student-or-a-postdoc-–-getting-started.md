@@ -33,7 +33,7 @@ Safety Handbook of the LCN is not available at the moment (as it needs updating)
 
 1.7. CMMP-specific requirements and documents. The Condensed Matter and Materials Physics (CMMP) section has a dedicated [website on safety](http://www.ucl.ac.uk/~ucapnsz/safety.html) in CMMP laboratories (F7, F8, F10c etc.). Most importantly, the website contains laboratory-specific local rules and risk assessments, which you need to read before starting your work there. Before starting you will also need to fill in and sign the CMMP Work Permit form.
 
-The final note here is that it’s a good idea to speak up. After all, you may have more experience with certain techniques and equipment than others in our group. If you see a procedure which you have a strong reason to believe is risky, please voice your concerns. Similarly, if you notice that some safety measures are excessive, please also speak up. If you know that there is way to do the same thing easier and quicker, tell us – we would love to learn it!
+The final note here is that it’s a good idea to speak up. After all, you may have more experience with certain techniques and equipment than others in our group. If you see a procedure which you have a strong reason to believe is risky, please voice your concerns. Similarly, if you notice that some safety measures are excessive, please also speak up. If you know that there is a way to do the same thing easier and quicker, tell us – we would love to learn it!
 
 
 ## 2. Equipment training.
