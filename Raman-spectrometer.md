@@ -6,4 +6,5 @@ A training session with an experienced user is required to use the instrument (f
 
 **User manuals**  
 [inVia User Guide](https://github.com/HMG-UCL/Wiki/blob/master/User%20Guide.chm)  - the user manual for both spectrometer and WiRE software, in the HTML help file format (.chm). The manufacturer doesn't provide manuals in any other format. This manual can be also accessed in the WiRE software (Help button).  
-Printed copies of laser manuals can be found near the spectrometer. We don't have electronic versions as of now.
+Printed copies of laser manuals can be found near the spectrometer. We don't have electronic versions as of now.  
+[RP20V Fiber Optical Probe (FOP) manual](https://github.com/HMG-UCL/Wiki/blob/master/H-9802-0638-01-A%20RP20%20User%20Guide.pdf)
