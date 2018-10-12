@@ -15,7 +15,7 @@ b) [R. Saito, Y. Tatsumi, S. Huang, X. Ling, and M.S. Dresselhaus, J. Phys. Cond
 4. Review papers about Raman spectroscopy of black phosphorus:
 a) [H.B. Ribeiro, M.A. Pimenta, and C.J.S. de Matos, J. Raman Spectrosc. 49, 76 (2018)](http://doi.org/10.1002/jrs.5238)
 b) [N. Mao, S. Zhang, J. Wu, J. Zhang, and L. Tong, Small Methods 2, 1700409 (2018).](http://doi.org/10.1002/smtd.201700409)
-Please note that Raman spectroscopy of black phosphorus is a rapidly developing are at the moment (year 2018) and these reviews don't contain the most recent papers.
+Please note that Raman spectroscopy of black phosphorus is a rapidly developing area at the moment (year 2018) and these reviews don't contain the most recent papers.
 
 5. Book ["Introductory Raman Spectroscopy" (J. R. Ferraro, K. Nakamoto, C. W. Brown)](http://www.sciencedirect.com/science/book/9780122541056).
 A general textbook about Raman spectroscopy.
