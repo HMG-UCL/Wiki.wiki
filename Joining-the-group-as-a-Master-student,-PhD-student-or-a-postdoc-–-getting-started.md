@@ -66,7 +66,7 @@ It’s essential to be on mailing lists of every UCL department (or unit) you wo
 * laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
 * CMMP mailing list – Denise Ottley (d.ottley@ucl.ac.uk)
 * Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
-* Department of Chemistry – Jadranka Butorac (j.butorac@ucl.ac.uk) - note that the mailing list is reset every Autumn and you might be accidentally removed!   
+* Department of Chemistry – Jadranka Butorac (j.butorac@ucl.ac.uk) - note that the mailing list is reset every September and your address will be removed if you are not classified as a member of that department, so you will need to ask for joining every year   
 * London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
 * Thomas Young Centre – sign up using [this online form](http://eepurl.com/rAjZf)  
 * Soft materials mailing list - Stefan Guldin (s.guldin@ucl.ac.uk)  
