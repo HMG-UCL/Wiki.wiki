@@ -107,7 +107,7 @@ Courses [listed on Thomas Young Centre website](https://www.thomasyoungcentre.or
 Courses for [postgraduate master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/postgraduate/masters). Example: 
 CHEMGM03/CHEMGM04 Simulation Methods in Materials Chemistry
 
-In addition to the above, the UCL Doctoral School offers a range of courses for all UCL postgraduate students called [Doctoral Skills Development Programme](https://doctoral-skills.ucl.ac.uk/). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching).
+In addition to the above, the UCL Doctoral School offers a range of courses for all UCL postgraduate students called [Doctoral Skills Development Programme](https://doctoral-skills.ucl.ac.uk/). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching). The 3-part course "Your PhD" contains a lot of useful guidance for PhD students ([Part 1](https://doctoral-skills.ucl.ac.uk/course-details.pht?course_ID=500), [Part 2](https://doctoral-skills.ucl.ac.uk/course-details.pht?course_ID=35), [Part 3](https://doctoral-skills.ucl.ac.uk/course-details.pht?course_ID=36)).
 
 5.2. Undergraduate courses.
 
