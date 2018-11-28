@@ -165,7 +165,7 @@ Solid State Physics course by Steven H. Simon at University of Oxford:
 [2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)  
 
 5.5 Workshops and summer schools.  
-To be added later. You can find some summer schools simply by searching for "(name of your area of interest) summer schoool". Some of them repeat annually, others are organized just once. Examples: [Optoelectronics on 2D Materials](https://2doptoelectronics2018.epfl.ch/) (20-25/08/2018, Davos, Switzerland), [Graphene Study](https://graphene-flagship.eu/graphenestudy/) (01-06/07/2018, Gothenburg, Sweden).  
+To be added later. You can find some summer schools simply by searching for "(name of your area of interest) summer schoool". Some of them repeat annually. Examples: [Optoelectronics on 2D Materials](https://2doptoelectronics2018.epfl.ch/) (20-25/08/2018, Davos, Switzerland), [Graphene Study](https://graphene-flagship.eu/graphenestudy/) (01-06/07/2018, Gothenburg, Sweden), [2D Materials Summer Program](http://minic.umn.edu/2d-materials/summer-program-2018) (4-5/06/2018, Minneapolis, MN, USA).  
 
 ## 6. Group meetings and social get-togethers. 
 Group meetings are normally held every two weeks and are announced by email. They are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members. See the [lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings) page for details. 
