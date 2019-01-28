@@ -164,6 +164,8 @@ Solid State Physics course by Steven H. Simon at University of Oxford:
 [2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)  
 [2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)  
 
+[CS 61A: Structure and Interpretation of Computer Programs](https://cs61a.org/) - a comprehensive introductory computer programming course at UC Berkeley, recommended by [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) for learning Python
+
 5.5 Workshops and summer schools.  
 To be added later. You can find some summer schools simply by searching for "(name of your area of interest) summer schoool". Many of them repeat annually. Examples: [Optoelectronics on 2D Materials](https://2doptoelectronics2018.epfl.ch/) (20-25/08/2018, Davos, Switzerland), [Graphene Study](https://graphene-flagship.eu/graphenestudy/) (01-06/07/2018, Gothenburg, Sweden), [2D Materials Summer Program](http://minic.umn.edu/2d-materials/summer-program-2018) (4-5/06/2018, Minneapolis, MN, USA), [Boulder School in Condensed Matter and Materials Physics](https://boulderschool.yale.edu/) (2-27/07/2018, Boulder, CO, USA).  
 
