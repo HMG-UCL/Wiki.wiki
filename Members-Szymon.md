@@ -3,7 +3,7 @@
 
 ## Current post
 
-PhD student with [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
+PhD student, supervised by [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 
 ## Education
 * BSc Advanced Materials and Nanotechnology, Jagiellonian University in Krakow (2010 - 2011)
