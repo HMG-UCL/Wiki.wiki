@@ -11,7 +11,7 @@ PhD student with [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chr
 
 ## Research summary
 
-The main goal of my research project is synthesis and characterisation of atomically thin layers of violet phosphorus (Hittorf's phosphorus). Such two-dimensional material, which can be called "violet phosphorene" or "hittorfene" have so far been investigated only in computational studies, which predicted it to be a direct band gap (2.5 eV) semiconductor [[1](http://dx.doi.org/10.1021/acs.nanolett.5b05068)].
+The main goal of my research project is synthesis and characterisation of atomically thin layers of violet phosphorus (Hittorf's phosphorus). Such two-dimensional material, which can be called "violet phosphorene" or "hittorfene" has been so far investigated only in computational studies, which predicted it to be a direct band gap (2.5 eV) semiconductor [[1](http://dx.doi.org/10.1021/acs.nanolett.5b05068)].
 
 ## Contact details
 * Email: s.bartus.16@ucl.ac.uk, sz.bartus@gmail.com
