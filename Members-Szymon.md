@@ -20,4 +20,4 @@ The main goal of my research project is synthesis and characterisation of atomic
 
 
 ## Personal profile
-During my undergraduate degree, I spent 12 months on an internship at Element Six Ltd in Harwell, Oxfordshire, UK where I worked on two novel methods of diamond synthesis and on sintered diamond materials. In addition to my science and technology interests, I am an active glider pilot.
+During my undergraduate degree, I spent 12 months on an internship at Element Six Ltd in Harwell, Oxfordshire, UK where I worked on novel methods of diamond synthesis and on sintered diamond materials. In addition to my science and technology interests, I am an active glider pilot.
