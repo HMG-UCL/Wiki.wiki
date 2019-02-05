@@ -38,15 +38,15 @@ The final note here is that it’s a good idea to speak up. After all, you may h
 
 ## 2. Equipment training.
 Some equipment in our labs requires training before you can use it on your own. See [Equipment Use](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use) page for more details. In particular:  
-X-ray powder diffractometers - [Neal Skipper](https://github.com/HMG-UCL/Wiki/wiki/Members-Neal-Skipper) will provide training around October every year, contact him for details  
-gloveboxes - training can be given by any trained PhD student or postdoc  
-vacuum pumps - training in use and maintenance can be given by anybody who has been trained in maintenance
+* X-ray powder diffractometers - [Neal Skipper](https://github.com/HMG-UCL/Wiki/wiki/Members-Neal-Skipper) will provide training around October every year, contact him for details  
+* gloveboxes - training can be given by any trained PhD student or postdoc  
+* vacuum pumps - training in use and maintenance can be given by anybody who has been trained in maintenance
 
 If you are interested in using equipment not available in our own labs, you will need to contact relevant people to schedule training, for example:  
-TEM and SEM – available at the Department of Chemistry (but not only) – Steve Firth (s.firth@ucl.ac.uk)  
-AFM – available at the London Centre for Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
-STM - available at the LCN - Neil Curzon (n.curson@ucl.ac.uk)  
-capillary powder XRD - available at the Department of Chemistry – Martin Vickers (martin.vickers@ucl.ac.uk). Note: the XRD lab by default doesn't train Master students from other departments, so they will need to contact a PhD student or postdoc for measuring their samples.
+* TEM and SEM – available at the Department of Chemistry (but not only) – Steve Firth (s.firth@ucl.ac.uk)  
+* AFM – available at the London Centre for Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
+* STM - available at the LCN - Neil Curzon (n.curson@ucl.ac.uk)  
+* capillary powder XRD - available at the Department of Chemistry – Martin Vickers (martin.vickers@ucl.ac.uk). Note: the XRD lab by default doesn't train Master students from other departments, so they will need to contact a PhD student or postdoc for measuring their samples.
 Lists of equipment can usually be found on departmental websites (e.g. [list of facilities at the Dept. of Chemistry](http://www.ucl.ac.uk/chemistry/research/research-facilities), [at the LCN](https://www.london-nano.com/cleanroom-and-facilities), [at the Electrochemical Innovation Lab](https://www.ucl.ac.uk/electrochemical-innovation-lab/facilities), [at the Centre for Nature Inspired Engineering](https://www.natureinspiredengineering.org.uk/facility/equipment) and [at the Institute of Materials Discovery](http://www.ucl.ac.uk/institute-for-materials-discovery/facilities)). Also, there is a dedicated database of research equipment at UCL, designed to enhance sharing of equipment between groups, called [UCL Research Equipment Catalogue](https://www.ucl.ac.uk/platforms/equip_db). You can use the Catalogue website to directly enquire about using each device.
 
 Our group also has experience in using large central facilities, especially [ISIS Neutron and Muon Source](https://www.isis.stfc.ac.uk) and [Diamond Light Source](http://www.diamond.ac.uk) in the UK. Please ask your supervisor about details.
