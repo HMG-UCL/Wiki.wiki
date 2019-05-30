@@ -4,10 +4,11 @@ Our group owns a Renishaw inVia Raman spectrometer, which is currently located i
 
 A training session with an experienced user is required to use the instrument (for example [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch), [Chris](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard) or [Eliah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah)). The system was bought for 140 thousand pounds in 2006, so please take good care of it!
 
-In February 2019, the spectrometer was serviced by a Renishaw technician - see [this document](https://github.com/HMG-UCL/Wiki/blob/master/laser%20re-instal%20report_25-02-2019.pdf) for a list of maintenance performed.
-
 **User manuals**  
 [inVia User Guide](https://github.com/HMG-UCL/Wiki/blob/master/User%20Guide.chm)  - the user manual for both spectrometer and WiRE software, in the HTML help file format (.chm). The manufacturer doesn't provide manuals in any other format. This manual can be also accessed in the WiRE software (Help button).  
 Printed copies of laser manuals can be found near the spectrometer. We don't have electronic versions as of now.  
 [RP20 Fiber Optical Probe (FOP) manual](https://github.com/HMG-UCL/Wiki/blob/master/H-9802-0638-01-A%20RP20%20User%20Guide.pdf)
 
+**Maintenance performed by Renishaw**  
+June 2016: [list of tasks perfomed]()
+February 2019: [list of tasks perfomed](https://github.com/HMG-UCL/Wiki/blob/master/laser%20re-instal%20report_25-02-2019.pdf)
