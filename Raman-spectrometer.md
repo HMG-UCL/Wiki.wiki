@@ -9,4 +9,4 @@ A training session with an experienced user is required to use the instrument (f
 Printed copies of laser manuals can be found near the spectrometer. We don't have electronic versions as of now.  
 [RP20 Fiber Optical Probe (FOP) manual](https://github.com/HMG-UCL/Wiki/blob/master/H-9802-0638-01-A%20RP20%20User%20Guide.pdf)
 
-In February 2019, the spectrometer was serviced by a Renishaw technician - see this document for a list of maintenance performed.
+In February 2019, the spectrometer was serviced by a Renishaw technician - see [this document](https://github.com/HMG-UCL/Wiki/blob/master/laser%20re-instal%20report_25-02-2019.doc) for a list of maintenance performed.
