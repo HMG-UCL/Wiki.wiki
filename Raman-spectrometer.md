@@ -10,5 +10,5 @@ Printed copies of laser manuals can be found near the spectrometer. We don't hav
 [RP20 Fiber Optical Probe (FOP) manual](https://github.com/HMG-UCL/Wiki/blob/master/H-9802-0638-01-A%20RP20%20User%20Guide.pdf)
 
 **Maintenance performed by Renishaw**  
-June 2016: [list of tasks perfomed]()
+June 2016: [list of tasks perfomed](https://github.com/HMG-UCL/Wiki/blob/master/Service%20Acceptance%20H42218%2009.06.2016.pdf)  
 February 2019: [list of tasks perfomed](https://github.com/HMG-UCL/Wiki/blob/master/laser%20re-instal%20report_25-02-2019.pdf)
