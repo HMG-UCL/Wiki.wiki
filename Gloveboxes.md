@@ -6,6 +6,8 @@ Note: Periodically we will clean out samples left in communal areas. If samples 
 
 A short glovebox guide, written by [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) in 2017, can be seen [here](https://github.com/HMG-UCL/Wiki/blob/master/GloveboxTrainingManual.pdf).
 
+Catalog of options and spare parts can be seen [here](https://github.com/HMG-UCL/Wiki/blob/master/Options%20and%20Spare%20Parts_Br57_V9.pdf).
+
 **User manuals**
 1. [Manual which came with the glovebox number 4141 A ("non-solvent glovebox").](https://github.com/HMG-UCL/Wiki/blob/master/040600_Unilab_TP170mono_EN.pdf)  
 2. [Manual which came with the glovebox number 6713 ("solvent glovebox").](https://github.com/HMG-UCL/Wiki/blob/master/UniLab_Operator%20Manual_en_070629%20%20vorl%C3%A4ufige%20Version.pdf)
