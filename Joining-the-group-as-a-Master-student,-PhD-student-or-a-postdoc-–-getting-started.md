@@ -63,7 +63,7 @@ After obtaining your UCL login you will probably benefit from:
 3. [Filestore@UCL access](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration). All students and staff members can use these network drives for file storage.
 4. [Software in the UCL Software Database](http://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
 
-It’s essential to be on mailing lists of every UCL department (or unit) you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
+It’s essential to be on mailing lists of every UCL department or unit you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
 * laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
 * CMMP mailing list – Denise Ottley (d.ottley@ucl.ac.uk)
 * Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
@@ -81,7 +81,7 @@ The website for placing orders is called iProcurement and you can easily access 
 
 Obviously, there will be many items not available in one of the three stores listed in iProcurement. To buy other items, you will need to make a Non-Catalog Request (Shop -> Non-Catalog Request). Non-Catalog Requests can only be made from suppliers in the UCL database – as you will soon find out, the form will not work with any other companies. If you would like to request adding a new company, this is possible, but you will need to follow [this procedure](https://www.ucl.ac.uk/finance/purchasing/new-suppliers).
 
-However, iProcurement can’t be used for ordering goods or services from other UCL departments – for example ordering a lab coat from the Chemistry Stores or commissioning a customized piece of glassware from the Chemistry glassblower. In this case, the payment must be made as an Inter Departmental Transfer (IDT). IDTs can be created on the MyFinance website (home page -> compass icon -> UCL IDTs) but in the CMMP the preferred way is to email the details of each IDT (description, price and funding codes) to the CMMP Finance Administrator (James Gane, james.gane@ucl.ac.uk).
+However, iProcurement can’t be used for ordering goods or services from other UCL departments – for example ordering a lab coat from the Chemistry Stores or commissioning a customized piece of glassware from the Chemistry glassblower. In this case, the payment must be made as an Inter Departmental Transfer (IDT). IDTs can be created on the MyFinance website (home page -> compass icon -> UCL IDTs) but in the CMMP the preferred way is to email the details of each IDT (description, price and funding codes) to the CMMP Finance Administrator (Katherine Coleman, k.coleman@ucl.ac.uk).
 
 As you will see, the MyFinance system is not particularly user-friendly, so if you have any questions, consult the [help page](https://www.ucl.ac.uk/myfinance/help), ask experienced group members or the CMMP Finance Administrator.
 
