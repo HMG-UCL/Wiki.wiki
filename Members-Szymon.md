@@ -6,7 +6,7 @@
 PhD student, supervised by [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 
 ## Education
-* BSc Advanced Materials and Nanotechnology, Jagiellonian University in Krakow (2010 - 2011)
+* BSc Studies in Mathematics and Natural Sciences (major: Advanced Materials and Nanotechnology), Jagiellonian University in Krakow, Poland (2010 - 2011)
 * MSci Chemistry with Molecular Physics and a Year in Industry, Imperial College London (2011 - 2016)
 
 ## Research summary
