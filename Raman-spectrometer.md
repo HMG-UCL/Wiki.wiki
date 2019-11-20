@@ -4,7 +4,8 @@ Our group owns a Renishaw inVia Raman spectrometer, which is currently located i
 
 A training session with an experienced user is required to use the instrument (for example [Mohammed "Kashim"](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim), [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) or [Chris](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)). The system was bought for 140 thousand pounds in 2006, so please take good care of it!  
 
-[Short user guide - ver. 1.1](https://github.com/HMG-UCL/Wiki/blob/master/spectrometer%20use%20guide%20v1.1.pdf)
+[Short user guide - ver. 1.1](https://github.com/HMG-UCL/Wiki/blob/master/spectrometer%20use%20guide%20v1.1.pdf)  
+[Notes for training sessions - ver. 1.0](https://github.com/HMG-UCL/Wiki/blob/master/spectrometer%20training%20notes%20v1.0.pdf)
 
 **User manuals**  
 [inVia User Guide](https://github.com/HMG-UCL/Wiki/blob/master/User%20Guide.chm)  - the user manual for both spectrometer and WiRE software, in the HTML help file format (.chm). The manufacturer doesn't provide manuals in any other format. This manual can be also accessed in the WiRE software (Help button).  
