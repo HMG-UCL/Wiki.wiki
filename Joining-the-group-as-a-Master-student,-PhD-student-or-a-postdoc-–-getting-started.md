@@ -24,6 +24,7 @@ The form to fill in can be found [here](http://www.ucl.ac.uk/estates/safetynet/g
 1.5. Risk assessments. As you learned in online courses (1.1), before starting any laboratory work at UCL, a risk assessment (RA) must exist covering that work. The details of how a RA is prepared might differ among UCL departments (see the departmental safety handbooks – section 1.6.). In particular:  
 * Department of Physics and Astronomy. Work is covered by online risk assessment forms on [RiskNET](http://www.ucl.ac.uk/estates/safetynet/) website, which may be supplemented by laboratory-specific risk assessments (for example RAs for CMMP laboratories – see 1.7).   
 * Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthetic experiments, which have their own compact, paper-based RA form. See the departmental safety handbook for details (below).  
+
 If you are not sure about how to submit a RA form for your experiment or what to include, please talk to your supervisor or person responsible for given laboratory.
 
 1.6 Departmental safety handbooks. Most departments have safety handbooks, which describe safety-related procedures including risk assessments, laboratory working hours and policies on lone working.   
