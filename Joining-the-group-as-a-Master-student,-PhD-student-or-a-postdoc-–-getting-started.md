@@ -142,7 +142,7 @@ ELEC313P Advanced Nanotechnology and Nanosystems
 
 [Thomas Young Centre](https://www.thomasyoungcentre.org/) has a journal club (see [poster](https://github.com/HMG-UCL/Wiki/blob/master/TYC%20club%20poster.JPG)) where PhD students (and sometimes other researchers) discuss a chosen research paper every week. The papers are usually about computational studies of materials (see the [2017 paper list](https://github.com/HMG-UCL/Wiki/blob/master/2017%20paper%20list.pdf)). Even if your project is totally experimental, it's worth attending this journal club because computational studies are large part of nanomaterials literature published nowadays. The club meets at 11:00 AM every Wednesday during terms, in A13, 4th floor, Physics Building. No registration is required, but you will need to sign up to the TYC newsletter (see above) to receive information about the papers to be discussed. Don't worry if you don't understand the discussed paper entirely - none of the attendees typically do.  
 
-[Michael Parkes](https://www.ucl.ac.uk/chemistry/people/dr-michael-parkes) from the UCL Dept. of Chemistry periodically organises a journal club where different physical chemistry papers are discussed. Email him in order to be on the mailing list of that club.
+[Michael Parkes](https://www.ucl.ac.uk/chemistry/people/michael-parkes) from the UCL Dept. of Chemistry periodically organises a journal club where different physical chemistry papers are discussed. Email him in order to be on the mailing list of that club.
 
 5.4. Online courses from other universities.
 
