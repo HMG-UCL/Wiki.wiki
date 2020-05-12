@@ -61,7 +61,7 @@ IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage, software l
 After obtaining your UCL login you will probably benefit from:
 1. [Virtual private network (VPN) access](http://www.ucl.ac.uk/isd/services/get-connected/remote-working/vpn). This will allow you to access the Internet via the UCL network from outside the campus, so all literature databases will be accessible just like when using the UCL Wi-Fi.
 2. [Print@UCL access](http://www.ucl.ac.uk/isd/services/print-copy-scan). This service allows to remotely use many shared printers and scanners at UCL. In particular, the high quality printer/scanner in room E21, Physics Building.
-3. [Filestore@UCL access](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration). All students and staff members can use these network drives for file storage.
+3. [Filestore@UCL access](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration). All students and staff members can use these network drives for file storage. 100 GB is allocated to everybody by default. If you need more space, you can apply for the [Research Data Storage Service](https://www.ucl.ac.uk/isd/services/research-it/research-data-storage-service).
 4. [Software in the UCL Software Database](http://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
 
 It’s essential to be on mailing lists of every UCL department or unit you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
