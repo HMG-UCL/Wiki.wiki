@@ -13,6 +13,7 @@ PhD students:
 * [Aasim Shaffi](https://github.com/HMG-UCL/Wiki/wiki/Members-Aasim)
 * [Gyen Angel](https://github.com/HMG-UCL/Wiki/wiki/Members-Gyen)
 * [Fengfei Zhang](https://github.com/HMG-UCL/Wiki/wiki/Members-Fengfei)
+* [Hanieh Akbari](https://github.com/HMG-UCL/Wiki/wiki/Members-Hanieh)
 
 Master students:  
 * [Laurence Steinpress](https://github.com/HMG-UCL/Wiki/wiki/Members-Laurence)
