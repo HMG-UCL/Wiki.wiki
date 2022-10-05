@@ -9,7 +9,10 @@ PhD students:
 * [Hector Lancaster](https://github.com/HMG-UCL/Wiki/wiki/Members-Hector)
 * [Szymon Bartuś](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
 * [Rebecca Shutt](https://github.com/HMG-UCL/Wiki/wiki/Members-Becky)
-
+* [Chenwei Zheng](https://github.com/HMG-UCL/Wiki/wiki/Members-Chenwei)
+* [Aasim Shaffi](https://github.com/HMG-UCL/Wiki/wiki/Members-Aasim)
+* [Gyen Angel](https://github.com/HMG-UCL/Wiki/wiki/Members-Gyen)
+* [Fengfei Zhang](https://github.com/HMG-UCL/Wiki/wiki/Members-Fengfei)
 
 Past members:
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
