@@ -1,6 +1,7 @@
 ![Nanostructured Materials Group](https://github.com/HMG-UCL/Wiki/blob/master/logo.png)
 
 # [Home](https://github.com/HMG-UCL/Wiki/wiki)
+# [Group Members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
 # [Getting Started](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ### [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
@@ -12,7 +13,7 @@
 * ### [Raman spectrometer](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectrometer)
 * ### [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
 * ### [Washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
-# [Group Members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
+
 
 
 
