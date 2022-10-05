@@ -1,6 +1,7 @@
 ![Nanostructured Materials Group](https://github.com/HMG-UCL/Wiki/blob/master/logo.png)
 
 # [Home](https://github.com/HMG-UCL/Wiki/wiki)
+# [Getting Started](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ### [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
 ### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
@@ -20,6 +21,6 @@
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * ### [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
 
-# [Getting Started](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
+
 
 # [Group Meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
