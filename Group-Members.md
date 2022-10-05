@@ -3,11 +3,7 @@ Principal Investigators:
 * [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 
 Postdoctoral research associates and research fellows:
-* [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley)
-* [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen)
-* [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller)
-* Cip Pruneau
-* Andrew Seel
+
 
 PhD students:
 * [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) (C.H)
@@ -19,7 +15,9 @@ PhD students:
 * [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) (N.S.)
 * [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) (C.H)
 
-* [Associated PhD students](https://github.com/HMG-UCL/Wiki/wiki/Associated-PhD-Students)
-* [Past PhD students](https://github.com/HMG-UCL/Wiki/wiki/Past-PhD-Students)
-
-If you are not listed and would like a page, either create one or contact [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) or [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon).
+Past members:
+* [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
+* [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen) - former PhD student
+* [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller) 
+* Cip Pruneau - former postdoc
+* Andrew Seel
