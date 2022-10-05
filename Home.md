@@ -1,12 +1,1 @@
-Welcome to our group wiki! Use menu on the right or links below to navigate.
-
-* [Lab procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
-* [Group members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
-* [Literature & theory](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
-* [Administrative issues](https://github.com/HMG-UCL/Wiki/wiki/Admin)
-* [Lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
-
-For a guide on how to use the wiki, click [here](https://github.com/HMG-UCL/Wiki/blob/master/How%20to%20use%20the%20wiki.pdf).
-
-<img src="https://github.com/HMG-UCL/Wiki/blob/master/logo.png" width="600">
-
+Welcome to the Wiki of Howard and Skipper research groups at the Department of Physics, UCL!
