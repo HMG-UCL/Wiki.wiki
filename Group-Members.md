@@ -3,7 +3,7 @@ Principal Investigators:
 * [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 
 Postdoctoral research associates and research fellows:
-(currently none)
+* (currently none)
 
 PhD students:
 * [Szymon Bartuś](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
