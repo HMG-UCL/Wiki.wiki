@@ -1,8 +1,13 @@
 ![Nanostructured Materials Group](https://github.com/HMG-UCL/Wiki/blob/master/logo.png)
 
 # [Home](https://github.com/HMG-UCL/Wiki/wiki)
+
 # [Group Members](https://github.com/HMG-UCL/Wiki/wiki/Group-Members)
+
 # [Getting Started](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
+
+# [Group Meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
+
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ### [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
 ### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
@@ -14,9 +19,6 @@
 * ### [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
 * ### [Washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
 
-
-
-
 # [Literature](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
 * ### [Characterisation Techniques](https://github.com/HMG-UCL/Wiki/wiki/Characterisation-techniques)
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
@@ -24,4 +26,3 @@
 
 
 
-# [Group Meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
