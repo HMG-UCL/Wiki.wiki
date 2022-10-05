@@ -1,4 +1,4 @@
-Update if any items or details are missing. A list below details common items and which grant code to order them on. The item numbers are also shown.
+Items to be ordered using the group budget or the CMMP budget:
 
 * Gloves
 * Foil
@@ -23,7 +23,7 @@ Update if any items or details are missing. A list below details common items an
 * Swagelok
 * MCD vacuum
 
-Individual pieces of equipment (to be purchased from your own budget):
+To be purchased from your own budget:
 * Crystals and powders
 * TEM grids
 * Mica and other substrates
