@@ -15,7 +15,7 @@ PhD students:
 * [Fengfei Zhang](https://github.com/HMG-UCL/Wiki/wiki/Members-Fengfei)
 
 Master students:  
-(currently none)
+* [Laurence Steinpress](https://github.com/HMG-UCL/Wiki/wiki/Members-Laurence)
 
 Past members:
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
