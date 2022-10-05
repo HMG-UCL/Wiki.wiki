@@ -3,19 +3,19 @@ Principal Investigators:
 * [Chris Howard](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)
 
 Postdoctoral research associates and research fellows:
-
+(currently none)
 
 PhD students:
-* [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) (C.H)
-* [Anna](https://github.com/HMG-UCL/Wiki/wiki/Anna) (N.S.)
-* [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) (C.H)
-* [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy) (C.H)
-* [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) (C.H)
-* [David](https://github.com/HMG-UCL/Wiki/wiki/David-Ingram) (N.S.)
-* [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) (N.S.)
-* [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) (C.H)
+* [Szymon Bartuś](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
+
 
 Past members:
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen) - former PhD student
-* Cip Pruneau - former postdoc
+* [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) - former PhD student
+* [Anna](https://github.com/HMG-UCL/Wiki/wiki/Anna) - former PhD student
+* [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) - former PhD student
+* [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy) - former PhD student
+* [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) - former PhD student
+* [David](https://github.com/HMG-UCL/Wiki/wiki/David-Ingram) - former PhD student
+* [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) - former PhD student
