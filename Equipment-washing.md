@@ -1,5 +1,5 @@
 
-Mitche's cleaning methods:
+Mitch's cleaning methods:
 
 The general recommended cleaning routine used for anything:
 * Rinse with acetone (if using plastic then skip this step)
