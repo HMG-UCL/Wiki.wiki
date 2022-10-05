@@ -18,6 +18,4 @@ PhD students:
 Past members:
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen) - former PhD student
-* [Thomas Miller](https://github.com/HMG-UCL/Wiki/wiki/Members-Thomas-Miller) 
 * Cip Pruneau - former postdoc
-* Andrew Seel
