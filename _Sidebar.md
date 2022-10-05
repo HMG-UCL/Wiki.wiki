@@ -11,7 +11,7 @@
 ### [Ordering Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Lab-Items)
 ### [Equipment Use](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use)
 * ###  [Gloveboxes](https://github.com/HMG-UCL/Wiki/wiki/Gloveboxes)
-* ### [Pumps](https://github.com/HMG-UCL/Wiki/wiki/Pumps)
+* ### [Vacuum pumps](https://github.com/HMG-UCL/Wiki/wiki/Vacuum-pumps)
 * ### [Ammonia rig](https://github.com/HMG-UCL/Wiki/wiki/Equipment-ammonia-rig)
 * ### [Raman spectrometer](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectrometer)
 * ### [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
