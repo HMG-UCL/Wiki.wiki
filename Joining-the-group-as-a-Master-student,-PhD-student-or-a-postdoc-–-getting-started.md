@@ -1,16 +1,16 @@
 Welcome to our group! In this section you can find useful information about starting your work.
 
 ## 1. Safety matters.
-1.1. Compulsory online safety courses. You will need to complete the following online courses before starting your work (available through the [UCL Moodle](https://moodle.ucl.ac.uk) learning platform):  
-[UCL Safety Induction](https://moodle.ucl.ac.uk/enrol/index.php?id=38969)  
-[Basic Fire Safety](https://moodle.ucl.ac.uk/enrol/index.php?id=39149)  
-[Principles of Laboratory Safety](https://moodle.ucl.ac.uk/enrol/index.php?id=39173)  
-[Principles of Risk Assessment](https://moodle.ucl.ac.uk/course/view.php?id=39177)
+1.1. Compulsory online safety courses. You will need to complete the following online courses before starting your work:  
+[UCL Safety Induction](https://ucl.learnupon.com/catalog/courses/741810)  
+[UCL Fire Safety](https://ucl.learnupon.com/catalog/courses/2566048)  
+[Principles of Laboratory Safety](https://ucl.learnupon.com/catalog/courses/741789)  
+[Principles of Risk Assessment](https://ucl.learnupon.com/catalog/courses/741795)
 
 1.2. Local safety inductions (LSI). As noted in the UCL Safety Induction course, you will need to undergo a local (departmental) safety induction. Such induction may also contain the local fire safety induction (see below). Please contact the relevant Departmental Safety Officer (DSO) to arrange the session, for example:  
 Department of Physics and Astronomy – Lee Bebbington (l.bebbington@ucl.ac.uk)  
-Department of Chemistry – Brian Kavanagh (b.kavanagh@ucl.ac.uk)  
-London Centre for Nanotechnology (LCN) – Paul Cassell (p.cassell@ucl.ac.uk)  
+Department of Chemistry – Robert Wilson (robert.wilson@ucl.ac.uk)  
+London Centre for Nanotechnology (LCN) – Matt Lougher (m.lougher@ucl.ac.uk)  
 The form to fill in can be found [here](http://www.ucl.ac.uk/estates/safetynet/guidance/induction/index.htm). At the Department of Chemistry, you will also need to enrol in the Moodle course [UCL Department of Chemistry Safety Page](https://moodle.ucl.ac.uk/course/view.php?id=40551) and do all the steps described there. Passing a local safety induction is needed to obtain a card access to a given building.
 
 1.3. Local fire inductions. Similarly to above, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details. You will need to fill in form  [UCL Fire TN 086](http://www.ucl.ac.uk/estates/maintenance/fire/documents/UCLFire_TN_086.pdf) during the induction. See also [UCL Fire TN 086a](http://www.ucl.ac.uk/estates/maintenance/fire/documents/UCLFire_TN_086a.pdf) for guidance.
