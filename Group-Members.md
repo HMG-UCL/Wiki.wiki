@@ -6,7 +6,9 @@ Postdoctoral research associates and research fellows:
 (currently none)
 
 PhD students:
+* [Hector Lancaster](https://github.com/HMG-UCL/Wiki/wiki/Members-Hector)
 * [Szymon Bartuś](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
+* [Rebecca Shutt](https://github.com/HMG-UCL/Wiki/wiki/Members-Becky)
 
 
 Past members:
