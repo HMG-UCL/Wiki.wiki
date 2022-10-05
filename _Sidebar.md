@@ -16,8 +16,6 @@
 
 
 # [Literature](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
-* ### [Material Specific](https://github.com/HMG-UCL/Wiki/wiki/Lit-Material-specific-literature-and-theory)
-* ### [Electronic Theory of Low-D](https://github.com/HMG-UCL/Wiki/wiki/Lit-Electronic-theory-of-low-dimensional-systems)
 * ### [Characterisation Techniques](https://github.com/HMG-UCL/Wiki/wiki/Characterisation-techniques)
 * ### [Simulations](https://github.com/HMG-UCL/Wiki/wiki/Lit-Simulations)
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
