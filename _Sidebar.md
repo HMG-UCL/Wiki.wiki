@@ -22,7 +22,7 @@
 * ### [Simulations](https://github.com/HMG-UCL/Wiki/wiki/Lit-Simulations)
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * ### [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
-# [Administrative](https://github.com/HMG-UCL/Wiki/wiki/Administrative)
-* ### [Getting Started in Our Group](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
+
+# [Getting Started in Our Group](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
 
 # [Lab Meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
