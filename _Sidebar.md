@@ -10,7 +10,7 @@
 
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ### [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
-### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
+### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Lab-Items)
 ### [Equipment Use](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use)
 * ###  [Gloveboxes](https://github.com/HMG-UCL/Wiki/wiki/Gloveboxes)
 * ### [Pumps](https://github.com/HMG-UCL/Wiki/wiki/Pumps)
