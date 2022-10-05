@@ -6,9 +6,9 @@
 
 # [Getting Started](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
 
-# [Lab topics](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
+# [Lab Topics](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ### [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
-### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Lab-Items)
+### [Ordering Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Lab-Items)
 ### [Equipment Use](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use)
 * ###  [Gloveboxes](https://github.com/HMG-UCL/Wiki/wiki/Gloveboxes)
 * ### [Pumps](https://github.com/HMG-UCL/Wiki/wiki/Pumps)
