@@ -3,6 +3,7 @@
 # [Home](https://github.com/HMG-UCL/Wiki/wiki)
 # [Lab Procedures](https://github.com/HMG-UCL/Wiki/wiki/Lab-procedures)
 ### [Safety](https://github.com/HMG-UCL/Wiki/wiki/Safety)
+* ### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
 ### [Equipment Use](https://github.com/HMG-UCL/Wiki/wiki/Equipment-Use)
 * ###  [Gloveboxes](https://github.com/HMG-UCL/Wiki/wiki/Gloveboxes)
 * ### [Pumps](https://github.com/HMG-UCL/Wiki/wiki/Pumps)
@@ -23,6 +24,5 @@
 * ### [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
 # [Administrative](https://github.com/HMG-UCL/Wiki/wiki/Administrative)
 * ### [Getting Started in Our Group](https://github.com/HMG-UCL/Wiki/wiki/Joining-the-group-as-a-Master-student,-PhD-student-or-a-postdoc-%E2%80%93-getting-started)
-* ### [Lab Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders)
-* ### [Useful Contacts](https://github.com/HMG-UCL/Wiki/wiki/Admin-Useful-Contacts)
+
 # [Lab Meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings)
