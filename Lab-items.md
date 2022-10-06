@@ -21,3 +21,4 @@ Examples of items to be purchased from your own budget:
 * TEM grids
 * AFM substrates
 * XRD capillaries
+* equipment specific to your own project
