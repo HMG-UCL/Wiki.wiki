@@ -12,22 +12,23 @@ Department of Physics and Astronomy – Lee Bebbington (l.bebbington@ucl.ac.uk)
 Department of Chemistry – Robert Wilson (robert.wilson@ucl.ac.uk)  
 London Centre for Nanotechnology (LCN) – Matt Lougher (m.lougher@ucl.ac.uk)  
 Similarly, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details.
+You will be required to have separate inductions for all buildings/departments you are going to work in.
 
 1.3 At the Department of Chemistry, you will also need to enrol in the Moodle course [Chemistry Safety](https://moodle.ucl.ac.uk/course/view.php?id=26312) page and do all the steps described there. There is a new Moodle page for every academic year, so you will need to search for "Chemistry Safety" on Moodle every Autumn (the link leads to the 2022-23 edition).
 
-1.4. Safety training courses. The centralized UCL safety training courses are listed on the [SafetyNET](http://www.ucl.ac.uk/estates/safetynet/training/) page (the list also includes the compulsory courses listed above). Please note that most (or even all) of them are not offered to undergraduate students. In addition to these there are also courses organized by specific departments. The following courses might be useful:  
-* all courses in section “Laboratory Gases”: Compressed Gas Safety in the Laboratory, Connecting Regulators and Safe Cylinder Set-Up Practical Workshop, Using Gas Cylinders Safely within Universities
-* all courses on liquid nitrogen handling: Using Liquid Nitrogen Safely within Universities, Safe Decanting of Liquid Nitrogen Toolbox
+1.4. Safety training courses. The centralized UCL safety training courses are listed on the UCL Safety Services website [here](https://www.ucl.ac.uk/safety-services/safety-training). Please note they are by default not offered to undergraduate students. The following courses might be useful (or even compulsory, depending on your work):  
+* compressed gasses: Using Gas Cylinders Safely within Universities, Connecting Regulators and Safe Cylinder Set-Up training
+* liquid nitrogen: Liquid nitrogen in the workplace, Safe decanting of liquid nitrogen training
 * Safe Use of Fire Extinguishers
-* [Chem Eng Compressed Gas Safety](https://moodle.ucl.ac.uk/course/view.php?id=40825) online course and the accompanying practical course – this course is organised by the DSO of the Department of Chemical Engineering (Simon Barras, s.barras@ucl.ac.uk) and covers building and use of laboratory-scale compressed gas systems. Please contact him for details.
+There are also courses organized by specific departments (typically announced by email), for example:
+* [Chem Eng Compressed Gas Safety](https://moodle.ucl.ac.uk/course/view.php?id=9742) online course and the accompanying practical course – this course is organised by Dr Simon Barrass (s.barrass@ucl.ac.uk) at the Department of Chemical Engineering and covers the basics of building and use of laboratory-scale compressed gas systems. Please contact him for details.
 
-1.5. Risk assessments. As you learned in online courses (1.1), before starting any laboratory work at UCL, a risk assessment (RA) must exist covering that work. The details of how a RA is prepared might differ among UCL departments (see the departmental safety handbooks – section 1.6.). In particular:  
-* Department of Physics and Astronomy. Work is covered by online risk assessment forms on [RiskNET](http://www.ucl.ac.uk/estates/safetynet/) website, which may be supplemented by laboratory-specific risk assessments (for example RAs for CMMP laboratories – see 1.7).   
-* Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthetic experiments, which have their own compact, paper-based RA form. See the departmental safety handbook for details (below).  
-
+1.5. Risk assessments. As you learned in the online courses (1.1), before starting any laboratory work at UCL, a risk assessment (RA) must exist covering that work. The details of how a RA is prepared might differ among UCL departments (see the departmental safety handbooks – section 1.6.). In particular:  
+* Department of Physics and Astronomy. Work is covered by online risk assessment forms on [RiskNET](https://ucl-safety.co.uk/).
+* Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthesis experiments, which have their own, compact, paper-based RA form (posted on the Chemistry Safety Moodle page). See the departmental safety handbook for details (below).  
 If you are not sure about how to submit a RA form for your experiment or what to include, please talk to your supervisor or person responsible for given laboratory.
 
-1.6 Departmental safety handbooks. Most UCL departments have safety handbooks, which describe the current safety-related procedures including risk assessments, laboratory working hours and policies on lone working.   
+1.6 Departmental safety handbooks. Most UCL departments have safety handbooks, which describe the current safety-related procedures including risk assessments, laboratory working hours and policies on lone working. They are updated periodically, so make sure you read the current version.
 Safety Handbook of the Department of Chemistry can be found on the [departmental safety page](https://www.ucl.ac.uk/chemistry/about-us/safety).  
 Safety Handbook of the Department of Physics and Astronomy can be found on the CMMP safety website [here](https://www.ucl.ac.uk/~ucapnsz/2019.10.01_pa_health_and_safety_handbook_19_v13.pdf).   
 Safety Handbook of the LCN can be found on the [LCN safety page](https://www.london-nano.com/staff-area/UCL/health-safety).
