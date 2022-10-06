@@ -65,11 +65,11 @@ IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage, software l
 After obtaining your UCL login you will probably benefit from:
 1. [Virtual private network (VPN) access](https://www.ucl.ac.uk/isd/services/get-connected/ucl-virtual-private-network-vpn). This will allow you to access the Internet via the UCL network from outside the campus, so all literature databases will be accessible just like when using the UCL Wi-Fi.
 2. [Print@UCL access](https://www.ucl.ac.uk/isd/services/print-copy-scan-services). This service allows to remotely all shared printers and scanners at UCL.
-3. [Filestore@UCL access](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration). All students and staff members can use these network drives for file storage. 100 GB is allocated to everybody by default. If you need more space, you can apply for the [Research Data Storage Service](https://www.ucl.ac.uk/isd/services/research-it/research-data-storage-service).
-4. [Software in the UCL Software Database](http://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
+3. [Filestore@UCL access](https://www.ucl.ac.uk/isd/services/file-storage-sharing/home-n-drive). All students and staff members can use these network drives for file storage. 100 GB is allocated to everybody by default. If you need more space, you can use UCL's [OneDrive for Business](https://www.ucl.ac.uk/isd/services/file-storage-sharing/onedrive-for-business) or apply for the [Research Data Storage Service](https://www.ucl.ac.uk/advanced-research-computing/platforms/research-data-platforms/research-data-storage-service).
+4. [Software in the UCL Software Database](https://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
 
 It’s essential to be on mailing lists of every UCL department or unit you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
-* laboratory F10c user mailing list, which is the _de facto_ mailing list of our group - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
+* laboratory F10c user mailing list, which is the _de facto_ mailing list of our two groups - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
 * CMMP mailing list – Denise Ottley (d.ottley@ucl.ac.uk)
 * Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
 * Department of Chemistry – Jadranka Butorac (j.butorac@ucl.ac.uk) - note that the mailing list is reset every September and your address will be removed if you are not classified as a member of that department, so you will need to ask for joining every year   
