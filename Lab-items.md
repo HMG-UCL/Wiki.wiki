@@ -4,6 +4,7 @@ Examples of items to be ordered using the group budget or the CMMP budget:
 * Kimtech wipes
 * safety glasses
 * glovebox gloves and other accessories
+* other spare parts for lab equipment
 * micropipette tips
 * vials
 * glass slides
