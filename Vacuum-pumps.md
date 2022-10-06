@@ -1,1 +1,3 @@
-There are Pfeiffer guides to [using turbo pumps](https://github.com/HMG-UCL/Wiki/blob/master/hicubepump.pdf) and to the [physics of turbopumps](https://github.com/HMG-UCL/Wiki/blob/master/pfeiffer%20working%20with%20turbopumps.pdf) linked here. 
+At the moment of writing this (late 2022), our groups have 3 working turbomolecular vacuum pump stations ("turbo pumps"): 1 Pfeiffer HiCube 80 Eco ("Alice") and 2 Pfeiffer TSU 071 E ("Tweedledee" and "Tweedledum"). We mainly use them for drying and outgassing samples. Using them requires training - it can given by an experienced PhD student or staff member.
+
+User manuals and other documentation can be found on Pfeiffer website here: https://www.pfeiffer-vacuum.com/en/download-center/
