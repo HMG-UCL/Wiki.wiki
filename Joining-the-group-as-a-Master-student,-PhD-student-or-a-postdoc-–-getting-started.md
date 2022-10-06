@@ -107,7 +107,7 @@ Courses for the [MSc Nanotechnology](https://www.ucl.ac.uk/prospective-students/
 ELEC0122 Experimental Techniques for Nanotechnology (a laboratory course)   
 ELEC0124 Electrical Transport in Nanosystems   
 
-Courses for [postgraduate taught master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/study-here/postgraduate-taught). Example: 
+Courses for [postgraduate taught master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/study-here/postgraduate-taught). Examples:                            
 CHEM0064 Simulation Methods in Materials Chemistry  
 CHEM0053 Frontiers in Materials Modelling   
 
