@@ -2,7 +2,7 @@
 
 Our group owns a Renishaw inVia Raman spectrometer, which is currently located in the F19 lab (basement of Physics Building). There are 2 lasers available to use with it: 488 nm/514 nm (blue/green) and 785 nm (near IR) as well as a range of accessories (e.g. cooling stage and different objectives). Raman spectroscopy is widely used in characterisation of different nanomaterials - see the [Raman spectroscopy](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectroscopy) page for overview of literature. The device can also be used for photoluminescence (fluorescence) measurements.
 
-A training session with an experienced user is required to use the instrument (for example [Mohammed "Kashim"](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim), [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) or [Chris](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)). The system was bought for 140 thousand pounds in 2006, so please take good care of it!  
+A training session with an experienced user is required to use the instrument (for example [Hector](https://github.com/HMG-UCL/Wiki/wiki/Members-Hector), [Szymon](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) or [Chris](https://github.com/HMG-UCL/Wiki/wiki/Members-Chris-Howard)). The system was bought for 140 thousand pounds in 2006, so please take good care of it!  
 
 [Short user guide - ver. 1.1](https://github.com/HMG-UCL/Wiki/blob/master/spectrometer%20use%20guide%20v1.1.pdf)  
 [Notes for training sessions - ver. 1.3](https://github.com/HMG-UCL/Wiki/blob/master/spectrometer%20training%20notes%20v1.3.pdf)
