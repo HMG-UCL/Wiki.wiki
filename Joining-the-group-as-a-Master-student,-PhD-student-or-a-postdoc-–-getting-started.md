@@ -97,23 +97,20 @@ Students at Centres for Doctoral Training (CDTs) might already be required to at
 
 5.1. Postgraduate courses.
 
-PHAS0076 TYC Materials Modelling (formerly called "PHASG473 Electronic Structure Methods for Materials Modelling"). This course is aimed at early postgraduate students interested in computational materials research and covers the basics of electronic structure calculations (especially DFT) and molecular dynamics calculations. The course was recently reorganized and in the 2018-19 academic year it will last from October 2018 till March 2019 (Terms 1 and 2) - see the [provisional schedule and syllabus](https://github.com/HMG-UCL/Wiki/blob/master/Schedule_TYC%20Materials%20Modelling%20Course.pdf). Contact the course administrator (Alexander Shluger, a.shluger@ucl.ac.uk) to enrol. The course is not examined.
+TYC Materials Modelling Course (formerly called "PHAS0076 TYC Materials Modelling" and "PHASG473 Electronic Structure Methods for Materials Modelling" in the UCL system): [official website](https://thomasyoungcentre.org/courses/course-in-materials-modelling/). This course is aimed at early postgraduate students interested in computational materials research and covers the basics of electronic structure calculations (especially DFT), molecular dynamics and some modern specialised topics. The course was recently reorganized and now lasts 2 terms (October till March, i.e. Term 1 and Term 2). Contact the course administrator (Alexander Shluger, a.shluger@ucl.ac.uk) to enrol. The course is not examined.
 
 Atomic Force Microscopy (AFM) training course. This short course is run periodically at the LCN to provide basic training in AFM. It consists of two lectures, three laboratory sessions and an exam session. Passing the exam allows to use the AFM instruments in the LCN labs. Contact Richard Thorogate (r.thorogate@ucl.ac.uk) for schedule and enrollment.
 
 Transferable Skills for Chemists. This online course, aimed at both undergraduate and postgraduate students, provides basic training in interpretation of data from different analytical techniques, e.g. XPS, mass spectrometry, powder XRD, UV-vis spectroscopy and also in using Origin software and basic programming. In particular, it contains a step-by-step tutorial on using Bruker DIFFRAC.EVA software for powder XRD pattern analysis (which is available on chosen computers at the Dept. of Chemistry). Contact Chris Blackman (c.blackman@ucl.ac.uk) to enrol.
 
-Courses for the [MSc Nanotechnology](http://www.ee.ucl.ac.uk/masters/msc-nano) program. Course list and syllabi are on the program website. Examples:  
-NANOGC02 Physical Science for Nanotechnology   
-NANOGC03 Experimental Techniques for Nanotechnology (a laboratory course)   
-NANOGC06 Electrical Transport in Nanosystems   
+Courses for the [MSc Nanotechnology](https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/nanotechnology-msc) program. Course list and syllabi are on the program website. Examples:   
+ELEC0122 Experimental Techniques for Nanotechnology (a laboratory course)   
+ELEC0124 Electrical Transport in Nanosystems   
 
-Courses [listed on Thomas Young Centre website](https://www.thomasyoungcentre.org/students/courses/) (most of them offered by other London-based universities). 
+Courses for [postgraduate taught master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/study-here/postgraduate-taught). Example: 
+CHEM0064 Simulation Methods in Materials Chemistry
 
-Courses for [postgraduate master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/postgraduate/masters). Example: 
-CHEMGM03/CHEMGM04 Simulation Methods in Materials Chemistry
-
-In addition to the above, the UCL Doctoral School offers a range of courses for all UCL postgraduate students called [Doctoral Skills Development Programme](https://doctoral-skills.ucl.ac.uk/). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching). The 3-part course "Your PhD" contains a lot of useful guidance for PhD students ([Part 1](https://doctoral-skills.ucl.ac.uk/course-details.pht?course_ID=500), [Part 2](https://doctoral-skills.ucl.ac.uk/course-details.pht?course_ID=35), [Part 3](https://doctoral-skills.ucl.ac.uk/course-details.pht?course_ID=36)).
+In addition to the above, the UCL Doctoral School offers a range of courses for all UCL postgraduate students called [Doctoral Skills Development Programme](https://www.ucl.ac.uk/human-resources/organisational-development/learning-academy/researcher-development/doctoral-skills-development-0). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching). The series "The PhD journey" contains a lot of useful guidance for PhD students.
 
 5.2. Undergraduate courses.
 
