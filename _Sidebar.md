@@ -16,7 +16,7 @@
 * ### [XRD](https://github.com/HMG-UCL/Wiki/wiki/Equipment-XRD)
 * ### [Washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
 
-# [Literature](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
+# [Literature](https://github.com/HMG-UCL/Wiki/wiki/Literature)
 * ### [Raman spectroscopy](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectroscopy)
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * ### [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
