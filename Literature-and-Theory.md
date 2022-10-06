@@ -1,1 +1,1 @@
-A general directory for members to upload theory and literature they think essential to their field.
+A general directory for members to upload literature.
