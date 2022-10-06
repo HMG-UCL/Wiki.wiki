@@ -136,9 +136,9 @@ Electronic and Electrical Engineering. Course lists can be found on pages for ea
 
 5.3. Journal clubs.
 
-[Thomas Young Centre](https://www.thomasyoungcentre.org/) has a journal club (see [poster](https://github.com/HMG-UCL/Wiki/blob/master/TYC%20club%20poster.JPG)) where PhD students (and sometimes other researchers) discuss a chosen research paper every week. The papers are usually about computational studies of materials (see the [2017 paper list](https://github.com/HMG-UCL/Wiki/blob/master/2017%20paper%20list.pdf)). Even if your project is totally experimental, it's worth attending this journal club because computational studies are large part of nanomaterials literature published nowadays. The club meets at 11:00 AM every Wednesday during terms, in A13, 4th floor, Physics Building. No registration is required, but you will need to sign up to the TYC newsletter (see above) to receive information about the papers to be discussed. Don't worry if you don't understand the discussed paper entirely - none of the attendees typically do.  
+[Thomas Young Centre](https://www.thomasyoungcentre.org/) has a journal club (see [poster](https://github.com/HMG-UCL/Wiki/blob/master/TYC%20club%20poster.JPG)) where PhD students (and sometimes other researchers) discuss chosen papers, usually in computational materials research (see the [2017 paper list](https://github.com/HMG-UCL/Wiki/blob/master/2017%20paper%20list.pdf)). Even if your project is totally experimental, it might be worth attending (computational studies are large part of nanomaterials literature nowadays). No registration is required - you just need to sign up to the TYC mailing list (link above) to receive information about the papers and locations.
 
-[Michael Parkes](https://www.ucl.ac.uk/chemistry/people/michael-parkes) from the UCL Dept. of Chemistry periodically organises a journal club where different physical chemistry papers are discussed. Email him in order to be on the mailing list of that club.
+[Michael Parkes](https://www.ucl.ac.uk/chemistry/people/michael-parkes) from the UCL Dept. of Chemistry organises a journal club where different physical chemistry papers are discussed. Email him for details.
 
 5.4. Online courses from other universities.
 
@@ -164,27 +164,27 @@ Solid State Physics course by Steven H. Simon at University of Oxford:
 [2014 course page](https://www-thphys.physics.ox.ac.uk/people/SteveSimon/condmat2014/condmat.html)  
 [2014 lecture videos](http://podcasts.ox.ac.uk/series/oxford-solid-state-basics)  
 
-[CS 61A: Structure and Interpretation of Computer Programs](https://cs61a.org/) - a comprehensive introductory computer programming course at UC Berkeley, recommended by [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) for learning Python
+[CS 61A: Structure and Interpretation of Computer Programs](https://cs61a.org/) - a fairly comprehensive introductory computer programming course at UC Berkeley, recommended by [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) for learning Python
 
 5.5 Workshops and summer schools.  
-To be added later. You can find some summer schools simply by searching for "(name of your area of interest) summer schoool". Many of them repeat annually. Examples: [Optoelectronics on 2D Materials](https://2doptoelectronics2018.epfl.ch/) (20-25/08/2018, Davos, Switzerland), [Graphene Study](https://graphene-flagship.eu/graphenestudy/) (01-06/07/2018, Gothenburg, Sweden), [2D Materials Summer Program](http://minic.umn.edu/2d-materials/summer-program-2018) (4-5/06/2018, Minneapolis, MN, USA), [Boulder School in Condensed Matter and Materials Physics](https://boulderschool.yale.edu/) (2-27/07/2018, Boulder, CO, USA).  
+To be added later. You can find some summer schools simply by searching for "(name of your area of interest) summer schoool". Many of them repeat annually. Examples: [Optoelectronics on 2D Materials](https://2doptoelectronics2018.epfl.ch/) (20-25/08/2018, Davos, Switzerland), [Graphene Study 2023](https://graphene-flagship.eu/events/graphene-study-2023/) (2-6/04/2023, Obergurgl, Austria), [2D Materials Summer Program](https://cse.umn.edu/minic/2d-materials-summer-program) (Minneapolis, MN, USA), [Boulder School in Condensed Matter and Materials Physics](https://boulderschool.yale.edu/) (Boulder, CO, USA).  
 
 ## 6. Group meetings and social get-togethers. 
-Group meetings are normally held every two weeks and are announced by email. They are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members. See the [lab meetings](https://github.com/HMG-UCL/Wiki/wiki/Lab-meetings) page for details. 
+At the time of writing this (2022), group meetings (of both Howard and Skipper groups) are held every week on Monday at 14:00 in Room A13, Physics Building. aThey are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members.
 
-In addition to that, the CMMP section has a weekly “CMMP tea” meeting on Thursday afternoons for socialising. Free coffee, tea and sweets are usually provided. Also announced by email.
+In addition to that, the CMMP section of the Physics Department has a weekly “CMMP Tea” meeting on Thursday afternoons for socialising and the LCN has a "Bun Day" meetings on Tuesdays (announced by email).
 
 
 ## 7. Laboratory notebooks and other record keeping.
-During any research work, including a Master project, PhD project or postdoctoral research it’s essential to keep records of your results and observations which can be easily accessed later. 
-Our department and our group don’t have any formal requirements on laboratory notebooks, but maintaining a proper notebook is in everybody’s best interest. It’s also worth taking notes outside the laboratory, e.g. when doing data analysis, simulations, literature search or even searching for suppliers. Some advice on how to keep a good laboratory notebook:  
+During any research work, including a Master project, PhD project or postdoctoral research it is essential to keep records of your results and observations which can be easily accessed later. 
+Our department and our groups don’t have any formal requirements for laboratory notebooks, but maintaining a proper notebook is in everybody’s best interest. It’s also worth taking notes outside the laboratory, e.g. when doing data analysis, simulations, literature search or even searching for suppliers. Some advice on how to keep a good laboratory notebook:  
 [Colin Purrington's blog](https://colinpurrington.com/tips/lab-notebooks) (aimed at biological researchers, but much advice is applicable elsewhere)  
 [Aerogel.org](http://www.aerogel.org/?p=814)   
 
-Personally, I (SB) use two notebooks: one for laboratory work and the other for all other work-related notes (data analysis, literature, notes from seminars etc.). I photograph them periodically to have a backup copy.
+Personally, I (SB) have two notebooks: one for laboratory work and the other for other work-related notes (data analysis, literature, notes from seminars etc.). I photograph them periodically to have a backup copy.
 
-In the recent few years electronic laboratory notebooks (in form of tablet apps) gained some popularity - see [this article](http://www.nature.com/news/going-paperless-the-digital-lab-1.9881) on Nature website and [these](http://axial.acs.org/2016/07/11/newbies-guide-electronic-lab-notebook/) [two](http://axial.acs.org/2016/11/14/electronic-lab-notebook-options/) articles in ACS Axial.
+In the recent years, electronic laboratory notebooks (in form of tablet apps) gained some popularity - see [this article](http://www.nature.com/news/going-paperless-the-digital-lab-1.9881) on Nature website and [these](http://axial.acs.org/2016/07/11/newbies-guide-electronic-lab-notebook/) [two](http://axial.acs.org/2016/11/14/electronic-lab-notebook-options/) articles in ACS Axial.
 
-Also, obviously, you should back up your computer files often. All students and staff at UCL have allocated network drives for file storage (see IT Matters above).
+Also, you should back up your computer files often. All students and staff at UCL have allocated network drives and cloud drives for file storage (see IT Matters above), which makes it easy.
 
 
