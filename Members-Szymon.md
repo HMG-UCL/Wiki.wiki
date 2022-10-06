@@ -1,4 +1,4 @@
-# Szymon Bartus
+# Szymon Bartuś
 <img src="https://github.com/HMG-UCL/Wiki/blob/master/Szymon.JPG" width="150">
 
 ## Current post
