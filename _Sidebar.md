@@ -17,7 +17,7 @@
 * ### [Washing](https://github.com/HMG-UCL/Wiki/wiki/Equipment-washing)
 
 # [Literature](https://github.com/HMG-UCL/Wiki/wiki/Literature-and-Theory)
-* ### [Characterisation Techniques](https://github.com/HMG-UCL/Wiki/wiki/Characterisation-techniques)
+* ### [Raman spectroscopy](https://github.com/HMG-UCL/Wiki/wiki/Raman-spectroscopy)
 * ### [Solutions](https://github.com/HMG-UCL/Wiki/wiki/Lit-Solutions)
 * ### [Intercalation](https://github.com/HMG-UCL/Wiki/wiki/Lit-Intercalation)
 
