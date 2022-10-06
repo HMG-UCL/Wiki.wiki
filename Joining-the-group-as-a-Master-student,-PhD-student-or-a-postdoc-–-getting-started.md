@@ -7,13 +7,13 @@ Welcome to our group! In this section you can find useful information about star
 [Principles of Laboratory Safety](https://ucl.learnupon.com/catalog/courses/741789)  
 [Principles of Risk Assessment](https://ucl.learnupon.com/catalog/courses/741795)
 
-1.2. Local safety inductions (LSI). As noted in the UCL Safety Induction course, you will need to undergo a local (departmental) safety induction. Such induction may also contain the local fire safety induction (see below). Please contact the relevant Departmental Safety Officer (DSO) to arrange the session, for example:  
+1.2. Local safety inductions (LSI) and local fire inductions. As noted in the UCL Safety Induction course, you will need to undergo a local (departmental) safety induction. Please contact the relevant Departmental Safety Officer (DSO) to arrange the session, for example:  
 Department of Physics and Astronomy – Lee Bebbington (l.bebbington@ucl.ac.uk)  
 Department of Chemistry – Robert Wilson (robert.wilson@ucl.ac.uk)  
 London Centre for Nanotechnology (LCN) – Matt Lougher (m.lougher@ucl.ac.uk)  
-The form to fill in can be found [here](http://www.ucl.ac.uk/estates/safetynet/guidance/induction/index.htm). At the Department of Chemistry, you will also need to enrol in the Moodle course [UCL Department of Chemistry Safety Page](https://moodle.ucl.ac.uk/course/view.php?id=40551) and do all the steps described there. Passing a local safety induction is needed to obtain a card access to a given building.
+Similarly, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details.
 
-1.3. Local fire inductions. Similarly to above, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details. You will need to fill in form  [UCL Fire TN 086](http://www.ucl.ac.uk/estates/maintenance/fire/documents/UCLFire_TN_086.pdf) during the induction. See also [UCL Fire TN 086a](http://www.ucl.ac.uk/estates/maintenance/fire/documents/UCLFire_TN_086a.pdf) for guidance.
+1.3 At the Department of Chemistry, you will also need to enrol in the Moodle course [Chemistry Safety](https://moodle.ucl.ac.uk/course/view.php?id=26312) page and do all the steps described there. There is a new Moodle page for every academic year, so you will need to search for "Chemistry Safety" on Moodle every Autumn (the link leads to the 2022-23 edition).
 
 1.4. Safety training courses. The centralized UCL safety training courses are listed on the [SafetyNET](http://www.ucl.ac.uk/estates/safetynet/training/) page (the list also includes the compulsory courses listed above). Please note that most (or even all) of them are not offered to undergraduate students. In addition to these there are also courses organized by specific departments. The following courses might be useful:  
 * all courses in section “Laboratory Gases”: Compressed Gas Safety in the Laboratory, Connecting Regulators and Safe Cylinder Set-Up Practical Workshop, Using Gas Cylinders Safely within Universities
