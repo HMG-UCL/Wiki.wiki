@@ -60,11 +60,11 @@ Our groups also have experience in using large central facilities, especially [I
 If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by [Swagelok](https://www.swagelok.com) company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
 
 ## 3. IT matters.
-IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage, software licensing, remote printing) are handled by the [Information Services Division (ISD)](http://www.ucl.ac.uk/isd).
+IT services at UCL (e.g. UCL logins, email, Wi-Fi, VPN, data storage, software licensing, remote printing) are handled by the [Information Services Division (ISD)](https://www.ucl.ac.uk/isd).
 
 After obtaining your UCL login you will probably benefit from:
-1. [Virtual private network (VPN) access](http://www.ucl.ac.uk/isd/services/get-connected/remote-working/vpn). This will allow you to access the Internet via the UCL network from outside the campus, so all literature databases will be accessible just like when using the UCL Wi-Fi.
-2. [Print@UCL access](http://www.ucl.ac.uk/isd/services/print-copy-scan). This service allows to remotely use many shared printers and scanners at UCL. In particular, the high quality printer/scanner in room E21, Physics Building.
+1. [Virtual private network (VPN) access](https://www.ucl.ac.uk/isd/services/get-connected/ucl-virtual-private-network-vpn). This will allow you to access the Internet via the UCL network from outside the campus, so all literature databases will be accessible just like when using the UCL Wi-Fi.
+2. [Print@UCL access](https://www.ucl.ac.uk/isd/services/print-copy-scan-services). This service allows to remotely all shared printers and scanners at UCL.
 3. [Filestore@UCL access](http://www.ucl.ac.uk/isd/services/filestore-sharing-collaboration). All students and staff members can use these network drives for file storage. 100 GB is allocated to everybody by default. If you need more space, you can apply for the [Research Data Storage Service](https://www.ucl.ac.uk/isd/services/research-it/research-data-storage-service).
 4. [Software in the UCL Software Database](http://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
 
