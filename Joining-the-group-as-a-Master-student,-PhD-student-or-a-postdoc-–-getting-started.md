@@ -108,8 +108,8 @@ ELEC0122 Experimental Techniques for Nanotechnology (a laboratory course)
 ELEC0124 Electrical Transport in Nanosystems   
 
 Courses for [postgraduate taught master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/study-here/postgraduate-taught). Example: 
-CHEM0064 Simulation Methods in Materials Chemistry
-CHEM0053 Frontiers in Materials Modelling
+CHEM0064 Simulation Methods in Materials Chemistry  
+CHEM0053 Frontiers in Materials Modelling   
 
 In addition to the above, the UCL Doctoral School offers a range of courses for all UCL PhD students called [Doctoral Skills Development Programme](https://www.ucl.ac.uk/human-resources/organisational-development/learning-academy/researcher-development/doctoral-skills-development-0). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching). The series "The PhD journey" contains a lot of useful guidance for PhD students.
 
