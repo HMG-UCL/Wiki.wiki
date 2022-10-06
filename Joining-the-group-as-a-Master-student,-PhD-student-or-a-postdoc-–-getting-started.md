@@ -55,7 +55,7 @@ If you are interested in using equipment not available in our own labs, you will
 
 Lists of equipment can usually be found on departmental websites (e.g. [at the LCN](https://www.london-nano.com/services/equipment), [at the Electrochemical Innovation Lab](https://www.ucl.ac.uk/electrochemical-innovation-lab/research/facilities-divisions), [at the Centre for Nature Inspired Engineering](https://www.ucl.ac.uk/nature-inspired-engineering/facilities) and [at the Institute of Materials Discovery](http://www.ucl.ac.uk/institute-for-materials-discovery/facilities)). Also, there is a dedicated database of research equipment at UCL, designed to enhance sharing of equipment between groups, called [UCL Research Equipment Catalogue](https://www.research-equipment.ucl.ac.uk/). You can use the Catalogue website to directly enquire about using each instrument.
 
-Our groups also have experience in using large central facilities, especially [ISIS Neutron and Muon Source](https://www.isis.stfc.ac.uk) and [Diamond Light Source](http://www.diamond.ac.uk) in the UK. Please ask your supervisor about details.
+Our groups also have experience in using large central facilities, especially [ISIS Neutron and Muon Source](https://www.isis.stfc.ac.uk) and [Diamond Light Source](https://www.diamond.ac.uk) in the UK. Please ask your supervisor about details.
 
 If you are planning to do much work with building pressure systems, you should consider attending a dedicated training course organized by [Swagelok](https://www.swagelok.com) company in [their London branch](https://london.swagelok.com). These courses are more extensive than the Compressed Gas Safety course taught by UCL Department of Chemical Engineering (above).
 
