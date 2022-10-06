@@ -20,6 +20,7 @@ You will be required to have separate inductions for all buildings/departments y
 * compressed gasses: Using Gas Cylinders Safely within Universities, Connecting Regulators and Safe Cylinder Set-Up training
 * liquid nitrogen: Liquid nitrogen in the workplace, Safe decanting of liquid nitrogen training
 * Safe Use of Fire Extinguishers
+
 There are also courses organized by specific departments (typically announced by email), for example:
 * [Chem Eng Compressed Gas Safety](https://moodle.ucl.ac.uk/course/view.php?id=9742) online course and the accompanying practical course – this course is organised by Dr Simon Barrass (s.barrass@ucl.ac.uk) at the Department of Chemical Engineering and covers the basics of building and use of laboratory-scale compressed gas systems. Please contact him for details.
 
