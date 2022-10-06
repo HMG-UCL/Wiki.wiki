@@ -1,2 +1,2 @@
 * [Intercalation compounds of graphite Dresselhaus'](http://www.tandfonline.com/doi/pdf/10.1080/00018730110113644)
-* [Physics of ternary graphite intercalation compounds Solin and Zabel](http://www.tandfonline.com/doi/abs/10.1080/00018738800101369?journalCode=tadp20) if not working click [here](https://www.researchgate.net/publication/243400683_Physics_of_ternary_graphite_intercalation_compounds)
+* [Physics of ternary graphite intercalation compounds Solin and Zabel](https://doi.org/10.1080/00018738800101369)
