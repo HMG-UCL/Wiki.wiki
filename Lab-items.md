@@ -19,6 +19,6 @@ Examples of items to be ordered using the group budget or the CMMP budget:
 Examples of items to be purchased from your own budget:
 * chemicals
 * TEM grids
-* AFM substrates
+* AFM tips and substrates
 * XRD capillaries
 * equipment specific to your own project
