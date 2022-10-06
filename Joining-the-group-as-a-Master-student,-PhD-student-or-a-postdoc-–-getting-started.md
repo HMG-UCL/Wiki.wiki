@@ -25,7 +25,7 @@ There are also courses organized by specific departments (typically announced by
 
 1.5. Risk assessments. As you learned in the online courses (1.1), before starting any laboratory work at UCL, a risk assessment (RA) must exist covering that work. The details of how a RA is prepared might differ among UCL departments (see the departmental safety handbooks – section 1.6.). In particular:  
 * Department of Physics and Astronomy. Work is covered by online risk assessment forms on [RiskNET](https://ucl-safety.co.uk/).
-* Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthesis experiments, which have their own, compact, paper-based RA form (posted on the Chemistry Safety Moodle page). See the departmental safety handbook for details (below).  
+* Department of Chemistry. Work is also covered by online RA forms on RiskNET, except for synthesis experiments, which have their own, compact, paper-based RA form (posted on the Chemistry Safety Moodle page). See the departmental safety handbook for details (below).     
 If you are not sure about how to submit a RA form for your experiment or what to include, please talk to your supervisor or person responsible for given laboratory.
 
 1.6 Departmental safety handbooks. Most UCL departments have safety handbooks, which describe the current safety-related procedures including risk assessments, laboratory working hours and policies on lone working. They are updated periodically, so make sure you read the current version.
