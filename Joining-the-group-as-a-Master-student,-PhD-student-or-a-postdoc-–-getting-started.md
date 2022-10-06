@@ -109,35 +109,30 @@ ELEC0124 Electrical Transport in Nanosystems
 
 Courses for [postgraduate taught master programs at the Department of Chemistry](https://www.ucl.ac.uk/chemistry/study-here/postgraduate-taught). Example: 
 CHEM0064 Simulation Methods in Materials Chemistry
+CHEM0053 Frontiers in Materials Modelling
 
-In addition to the above, the UCL Doctoral School offers a range of courses for all UCL postgraduate students called [Doctoral Skills Development Programme](https://www.ucl.ac.uk/human-resources/organisational-development/learning-academy/researcher-development/doctoral-skills-development-0). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching). The series "The PhD journey" contains a lot of useful guidance for PhD students.
+In addition to the above, the UCL Doctoral School offers a range of courses for all UCL PhD students called [Doctoral Skills Development Programme](https://www.ucl.ac.uk/human-resources/organisational-development/learning-academy/researcher-development/doctoral-skills-development-0). They include data analysis, statistics, introductory programming (Python, JavaScript, MATLAB) and soft skills (e.g. presenting, scientific writing, teaching). The series "The PhD journey" contains a lot of useful guidance for PhD students.
 
 5.2. Undergraduate courses.
 
-Registration for undergraduate courses is normally not possible for students not enrolled in a given program, but you might be interested in attending them not for credit. Contact the organizers for schedules and access to materials. The course pages can be easily found on [Moodle](https://moodle.ucl.ac.uk/).
+Registration for undergraduate courses (modules) is normally not possible for students not enrolled in a given program (degree course), but you might be interested in attending them not for credit. Contact the organizers for schedules and access to materials. The course pages can be easily found on [Moodle](https://moodle.ucl.ac.uk/).
 
-Physics. Course lists and syllabi can be found [here](http://www.ucl.ac.uk/physics-astronomy/intranet/current-students/undergraduate) (under “syllabus and module descriptions”). See also the Intercollegiate MSci courses, which are offered by other London universities.  
+Physics. Course lists can be found on pages for each program, e.g. [Physics MSci](https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/physics-msci).    
 year 3:  
-PHAS3225 Solid State Physics (Term 2: January - March). A course in introductory solid state physics, taught by CMMP staff. Can be useful for people who didn’t learn much solid state physics before, for example PhD students who graduated from chemistry programs. See also the Solid State Physics course at the University of Oxford below.  
-PHAS3447 Materials and Nanomaterials (Term 2).  
+PHAS0041 Solid State Physics (Term 2: January - March). A course in introductory solid state physics. Can be useful for people who didn’t learn much solid state physics before, for example PhD students who graduated from chemistry programs. See also the Solid State Physics course at the University of Oxford below.  
+PHAS0055 Materials and Energy Materials (Term 2).  
 year 4:  
-PHASM472/PHASG472 Order and Excitations in Condensed Matter (Term 2).  
-PHASM047/PHASG047 Physics of Advanced Materials (Term 2).  
-PHASM048/PHASG048 Theoretical Condensed Matter (Term 1).  
+PHAS0075 Order and Excitations in Condensed Matter (Term 2).  
+PHAS058 Physics of Advanced Materials (Term 2).  
+PHAS058 Theoretical Condensed Matter (Term 1).  
 
-Chemistry. Course lists and syllabi can be found [here](https://www.ucl.ac.uk/chemistry/undergraduate/synopses).  
+Chemistry. Course lists and syllabi can be found [here](https://www.ucl.ac.uk/chemistry/study-here/undergraduate-degrees/undergraduate-modules).  
 year 2:  
-CHEM2001 Chemistry of Materials  
+CHEM0012 Chemistry of Materials  
 year 3:  
-CHEM3401 New Directions in Materials Chemistry  
-year 4:  
-CHEMM004 Intense Radiation Sources for Chemistry  
-CHEMM103 Microstructural Control in Materials Science  
+CHEM0039 New Directions in Materials Chemistry  
 
-Electronic and Electrical Engineering. [Course list and syllabi](http://www.ee.ucl.ac.uk/undergraduate/course-syllabi)
-(may be out of date).  
-ELEC211P Introduction to Nanotechnology   
-ELEC313P Advanced Nanotechnology and Nanosystems   
+Electronic and Electrical Engineering. Course lists can be found on pages for each program, e.g. [Electronic and Electrical Engineering MEng](https://www.ucl.ac.uk/prospective-students/undergraduate/degrees/electronic-and-electrical-engineering-meng).    
 
 5.3. Journal clubs.
 
