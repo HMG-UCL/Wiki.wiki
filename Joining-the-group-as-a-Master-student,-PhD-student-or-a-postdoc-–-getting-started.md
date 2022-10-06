@@ -1,4 +1,4 @@
-Welcome to our group! In this section you can find useful information about starting your work.
+Welcome! In this section you can find useful information about starting your work.
 
 ## 1. Safety matters.
 1.1. Compulsory online safety courses. You will need to complete the following online courses before starting your work:  
@@ -68,19 +68,19 @@ After obtaining your UCL login you will probably benefit from:
 3. [Filestore@UCL access](https://www.ucl.ac.uk/isd/services/file-storage-sharing/home-n-drive). All students and staff members can use these network drives for file storage. 100 GB is allocated to everybody by default. If you need more space, you can use UCL's [OneDrive for Business](https://www.ucl.ac.uk/isd/services/file-storage-sharing/onedrive-for-business) or apply for the [Research Data Storage Service](https://www.ucl.ac.uk/advanced-research-computing/platforms/research-data-platforms/research-data-storage-service).
 4. [Software in the UCL Software Database](https://swdb.ucl.ac.uk/), for example Origin, MATLAB, CrystalMaker, Photoshop etc.
 
-It’s essential to be on mailing lists of every UCL department or unit you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person:  
-* laboratory F10c user mailing list, which is the _de facto_ mailing list of our two groups - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
-* CMMP mailing list – Denise Ottley (d.ottley@ucl.ac.uk)
-* Department of Physics and Astronomy – Khadija Bouzgan (k.bouzgan@ucl.ac.uk)  
-* Department of Chemistry – Jadranka Butorac (j.butorac@ucl.ac.uk) - note that the mailing list is reset every September and your address will be removed if you are not classified as a member of that department, so you will need to ask for joining every year   
-* London Centre of Nanotechnology – Denise Ottley (d.ottley@ucl.ac.uk)   
+It’s essential to be on mailing lists of every UCL department or unit you work at and other departments carrying out research which interests you. Mailing lists are used, among other things, for informing about seminars, safety issues and social events. To sign up, please contact the relevant person, for example:  
+* lab F10c user mailing list, which is the _de facto_ mailing list of our two groups - administators will change, so just send a request to everyone (f10c_lab_users@live.ucl.ac.uk)  
+* CMMP staff or CMMP students mailing list – Denise Ottley (d.ottley@ucl.ac.uk)
+* Department of Physics and Astronomy PhD students – Josie Bristow (josie.bristow@ucl.ac.uk)   
+* Department of Chemistry PhD students – Jadranka Butorac (j.butorac@ucl.ac.uk) - note that the mailing list is reset every September and your address will be removed if you are not classified as a member of that department, so you will need to ask for joining every year   
+* London Centre of Nanotechnology staff or students – Denise Ottley (d.ottley@ucl.ac.uk)   
 * Thomas Young Centre – sign up using [this online form](http://eepurl.com/rAjZf)  
 * Soft materials mailing list - Stefan Guldin (s.guldin@ucl.ac.uk)  
 
-Do you need a PC (desktop or laptop) or a display? We currently (2017) have some spare, so just ask. ISD also [provides some options](http://www.ucl.ac.uk/isd/services/software-hardware/hardware-purchasing) for hardware purchasing.
+If you need a computer (desktop or laptop) or other hardware (display, keyboard etc.), you can consider ordering it through UCL. In this case it will be funded from your project budget. There might also be an option to get a discount when purchasing yourself. See [this page](https://www.ucl.ac.uk/isd/services/software-hardware/hardware-purchasing) for details.
 
 ## 4. Purchasing and reimbursements.
-All items or services funded by the university should be ordered through the [MyFinance](https://www.ucl.ac.uk/finance/myfinance) system. You will need to know what funding codes to use for the purchase (there are always three codes: project, task and award). Some items or services can be bought from the group budget while others will need to be bought from your own allocated budget (see [Common Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders) for examples). 
+All items or services funded by the university should be ordered through the [MyFinance](https://www.ucl.ac.uk/myfinance) system. You will need to know what funding codes to use for the purchase (there are always three codes: project, task and award). Some items or services can be bought from the group budget while others will need to be bought from your own allocated budget (see [Common Items](https://github.com/HMG-UCL/Wiki/wiki/Admin-Common-Orders) for examples). 
 
 The website for placing orders is called iProcurement and you can easily access it from MyFinance home page (compass icon -> UCL iProcurement -> iProcurement Home Page). The easiest way to purchase items is to find them in one of the three stores listed (Shop -> Stores): UCL eMarket Place, RS Components (the link redirects to the RS website) or Anglian Chemicals. At the end of shopping, you will need to go to the checkout and specifiy the Deliver-To Location (use “F60 - Physics & Astro” for deliveries to Physics Building) and funding codes (Update Line -> Billing). You can save these details as default in you account preferences (top bar -> cogwheel icon -> Preferences -> iProcurement Preferences).
 
