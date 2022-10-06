@@ -11,6 +11,7 @@ PhD students:
 * [Rebecca Shutt](https://github.com/HMG-UCL/Wiki/wiki/Members-Becky)
 * [Chenwei Zheng](https://github.com/HMG-UCL/Wiki/wiki/Members-Chenwei)
 * [Aasim Shaffi](https://github.com/HMG-UCL/Wiki/wiki/Members-Aasim)
+* [Camilla Di Mino](https://github.com/HMG-UCL/Wiki/wiki/Members-Camilla)
 * [Gyen Angel](https://github.com/HMG-UCL/Wiki/wiki/Members-Gyen)
 * [Fengfei Zhang](https://github.com/HMG-UCL/Wiki/wiki/Members-Fengfei)
 * [Eva Aw](https://github.com/HMG-UCL/Wiki/wiki/Members-Eva)
