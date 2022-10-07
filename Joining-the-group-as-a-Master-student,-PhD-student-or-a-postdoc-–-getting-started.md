@@ -170,7 +170,7 @@ Solid State Physics course by Steven H. Simon at University of Oxford:
 To be added later. You can find some summer schools simply by searching for "(name of your area of interest) summer schoool". Many of them repeat annually. Examples: [Optoelectronics on 2D Materials](https://2doptoelectronics2018.epfl.ch/) (20-25/08/2018, Davos, Switzerland), [Graphene Study 2023](https://graphene-flagship.eu/events/graphene-study-2023/) (2-6/04/2023, Obergurgl, Austria), [2D Materials Summer Program](https://cse.umn.edu/minic/2d-materials-summer-program) (Minneapolis, MN, USA), [Boulder School in Condensed Matter and Materials Physics](https://boulderschool.yale.edu/) (Boulder, CO, USA).  
 
 ## 6. Group meetings and social get-togethers. 
-At the time of writing this (2022), group meetings (of both Howard and Skipper groups) are held every week on Monday at 14:00 in Room A13, Physics Building. aThey are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members.
+At the time of writing this (2022), group meetings (of both Howard and Skipper groups) are held every week on Monday at 14:00 in Room A13, Physics Building. They are used to discuss any urgent laboratory issues, interesting literature, and progress in our own research. Please don’t hesitate to raise an issue which might be of interest to other group members.
 
 In addition to that, the CMMP section of the Physics Department has a weekly “CMMP Tea” meeting on Thursday afternoons for socialising and the LCN has a "Bun Day" meetings on Tuesdays (announced by email).
 
