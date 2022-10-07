@@ -14,7 +14,7 @@ London Centre for Nanotechnology (LCN) – Matt Lougher (m.lougher@ucl.ac.uk)
 Similarly, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details.
 You will be required to have separate inductions for all buildings/departments you are going to work in.
 
-1.3 At the Department of Chemistry, you will also need to enrol in the Moodle course [Chemistry Safety](https://moodle.ucl.ac.uk/course/view.php?id=26312) page and do all the steps described there. There is a new Moodle page for every academic year, so you will need to search for "Chemistry Safety" on Moodle every Autumn (the link leads to the 2022-23 edition).
+1.3 At the Department of Chemistry, you will also need to enrol in the Moodle course [Chemistry Safety](https://moodle.ucl.ac.uk/course/view.php?id=26312) page and do all the steps described there. There is a new Moodle page for every academic year, so you will need to search for "Chemistry Safety" on Moodle every Autumn (the link leads to the 2022-23 edition). In that page you will need to pass the "Researcher Review" every year.
 
 1.4. Safety training courses. The centralized UCL safety training courses are listed on the UCL Safety Services website [here](https://www.ucl.ac.uk/safety-services/safety-training). Please note they are by default not offered to undergraduate students. The following courses might be useful (or even compulsory, depending on your work):  
 * compressed gasses: Using Gas Cylinders Safely within Universities, Connecting Regulators and Safe Cylinder Set-Up training
