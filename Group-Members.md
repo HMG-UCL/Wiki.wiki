@@ -30,6 +30,5 @@ Past members:
 * [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) - former PhD student
 * [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy) - former PhD student
 * [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) - former PhD student
-* [David](https://github.com/HMG-UCL/Wiki/wiki/David-Ingram) - former PhD student
 * [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) - former PhD student
 * [Emily](https://github.com/HMG-UCL/Wiki/wiki/Members-Emily) - former PhD student
