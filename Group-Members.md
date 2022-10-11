@@ -26,7 +26,7 @@ Past members:
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen) - former PhD student
 * [David Ingram](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Ingram) - former PhD student
 * [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) - former PhD student
-* [Anna](https://github.com/HMG-UCL/Wiki/wiki/Anna) - former PhD student
+* [Anna](https://github.com/HMG-UCL/Wiki/wiki/Members-Anna) - former PhD student
 * [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) - former PhD student
 * [Kathy](https://github.com/HMG-UCL/Wiki/wiki/Members-Kathy) - former PhD student
 * [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) - former PhD student
