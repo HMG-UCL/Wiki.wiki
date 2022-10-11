@@ -24,6 +24,7 @@ Past members:
 * [Adam Clancy](https://github.com/HMG-UCL/Wiki/wiki/Members-Adam) - former postdoc
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
 * [Patrick Cullen](https://github.com/HMG-UCL/Wiki/wiki/Members-Patrick-Cullen) - former PhD student
+* [David Ingram](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Ingram) - former PhD student
 * [Kashim](https://github.com/HMG-UCL/Wiki/wiki/Members-Kashim) - former PhD student
 * [Anna](https://github.com/HMG-UCL/Wiki/wiki/Anna) - former PhD student
 * [Nadir](https://github.com/HMG-UCL/Wiki/wiki/Members-Nadir) - former PhD student
