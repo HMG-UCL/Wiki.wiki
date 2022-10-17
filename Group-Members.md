@@ -16,6 +16,7 @@ PhD students:
 * [Fengfei Zhang](https://github.com/HMG-UCL/Wiki/wiki/Members-Fengfei)
 * [Eva Aw](https://github.com/HMG-UCL/Wiki/wiki/Members-Eva)
 * [Hanieh Akbari](https://github.com/HMG-UCL/Wiki/wiki/Members-Hanieh)
+* [Yidan Wang](https://github.com/HMG-UCL/Wiki/wiki/Members-Yidan)
 
 Master students:  
 * [Laurence Steinpress](https://github.com/HMG-UCL/Wiki/wiki/Members-Laurence)
