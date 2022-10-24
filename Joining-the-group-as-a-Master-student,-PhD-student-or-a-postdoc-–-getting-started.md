@@ -47,6 +47,8 @@ Some equipment in our labs requires training before you can use it on your own. 
 * gloveboxes - training can be given by any trained PhD student or staff member 
 * vacuum pumps - training can be given by any trained PhD student or staff member
 
+The booking calendar for equipment in our labs can be found [here](https://teamup.com/ks2a7cf70f258a3aa9).
+
 If you are interested in using equipment not available in our own labs, you will need to contact relevant people to schedule the training, for example:  
 * TEM and SEM – available at the Department of Chemistry (but not only) – Steve Firth (s.firth@ucl.ac.uk)  
 * AFM – available at the London Centre for Nanotechnology (LCN) – Richard Thorogate (r.thorogate@ucl.ac.uk) – see also the AFM course in section 5  
