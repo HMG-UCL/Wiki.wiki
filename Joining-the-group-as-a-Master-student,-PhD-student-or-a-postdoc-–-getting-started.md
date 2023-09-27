@@ -10,7 +10,7 @@ Welcome! In this section you can find useful information about starting your wor
 1.2. Local safety inductions (LSI) and local fire inductions. As noted in the UCL Safety Induction course, you will need to undergo a local (departmental) safety induction. Please contact the relevant Departmental Safety Officer (DSO) to arrange the session, for example:  
 Department of Physics and Astronomy – Lee Bebbington (l.bebbington@ucl.ac.uk)  
 Department of Chemistry – Robert Wilson (robert.wilson@ucl.ac.uk)  
-London Centre for Nanotechnology (LCN) – Matt Lougher (m.lougher@ucl.ac.uk)  
+London Centre for Nanotechnology (LCN) – Ralph Hick (r.hick@ucl.ac.uk)  
 Similarly, as noted in the Basic Fire Safety course, you will also need to pass a local fire safety induction. Such inductions can be given by designated people working in your area of the building – contact the DSO or your supervisor for details.
 You will be required to have separate inductions for all buildings/departments you are going to work in.
 
