@@ -17,9 +17,6 @@ PhD students:
 * [Yidan Wang](https://github.com/HMG-UCL/Wiki/wiki/Members-Yidan)
 * [Rakin Gilani](https://github.com/HMG-UCL/Wiki/wiki/Members-Rakin)
 
-Master students:  
-* [Laurence Steinpress](https://github.com/HMG-UCL/Wiki/wiki/Members-Laurence)
-
 Past members:
 * [Adam Clancy](https://github.com/HMG-UCL/Wiki/wiki/Members-Adam) - former postdoc
 * [David Buckley](https://github.com/HMG-UCL/Wiki/wiki/Members-David-Buckley) - former PhD student
