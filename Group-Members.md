@@ -7,10 +7,7 @@ Postdoctoral research associates and research fellows:
 
 PhD students:
 * [Hector Lancaster](https://github.com/HMG-UCL/Wiki/wiki/Members-Hector)
-* [Szymon Bartuś](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon)
-* [Rebecca Shutt](https://github.com/HMG-UCL/Wiki/wiki/Members-Becky)
 * [Chenwei Zheng](https://github.com/HMG-UCL/Wiki/wiki/Members-Chenwei)
-* [Aasim Shaffi](https://github.com/HMG-UCL/Wiki/wiki/Members-Aasim)
 * [Fengfei Zhang](https://github.com/HMG-UCL/Wiki/wiki/Members-Fengfei)
 * [Eva Aw](https://github.com/HMG-UCL/Wiki/wiki/Members-Eva)
 * [Hanieh Akbari](https://github.com/HMG-UCL/Wiki/wiki/Members-Hanieh)
@@ -31,3 +28,7 @@ Past members:
 * [Elijah](https://github.com/HMG-UCL/Wiki/wiki/Members-Elijah) - former PhD student
 * [Mitch](https://github.com/HMG-UCL/Wiki/wiki/Members-Mitch) - former PhD student
 * [Emily](https://github.com/HMG-UCL/Wiki/wiki/Members-Emily) - former PhD student
+* [Rebecca Shutt](https://github.com/HMG-UCL/Wiki/wiki/Members-Becky) - former PhD student
+* [Aasim Shaffi](https://github.com/HMG-UCL/Wiki/wiki/Members-Aasim) - former PhD student
+* [Szymon Bartuś](https://github.com/HMG-UCL/Wiki/wiki/Members-Szymon) - former PhD student
+
